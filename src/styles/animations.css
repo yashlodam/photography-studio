@@ -1,0 +1,135 @@
+/* Subtle editorial motion utilities */
+@keyframes heroKenBurns {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.09) translate3d(-1.2%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+}
+
+.hero-ken-burns {
+  animation: heroKenBurns 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes scrollCue {
+  0% {
+    transform: translateY(0);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateY(10px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 0.35;
+  }
+}
+
+.scroll-cue-line {
+  animation: scrollCue 2.4s ease-in-out infinite;
+}
+
+@keyframes shimmerPulse {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.img-skeleton {
+  background: linear-gradient(90deg, #ece5dc 25%, #f3eee7 50%, #ece5dc 75%);
+  background-size: 200% 100%;
+  animation: shimmerPulse 1.8s ease-in-out infinite;
+}
+
+@keyframes eqBar {
+  0%,
+  100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.eq-bar {
+  transform-origin: bottom center;
+  animation: eqBar 0.9s ease-in-out infinite;
+}
+
+.eq-bar-delay-1 {
+  animation-delay: 0.18s;
+}
+
+.eq-bar-delay-2 {
+  animation-delay: 0.36s;
+}
+
+@keyframes ambientDrift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate3d(-14px, 12px, 0) scale(1.08);
+    opacity: 1;
+  }
+}
+
+.ambient-drift {
+  animation: ambientDrift 18s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.ambient-drift-reverse {
+  animation: ambientDrift 22s ease-in-out infinite reverse;
+  will-change: transform, opacity;
+}
+
+@keyframes fallingMote {
+  0% {
+    transform: translate3d(0, -16px, 0) scale(0.8);
+    opacity: 0;
+  }
+  15% {
+    opacity: var(--mote-opacity, 0.28);
+  }
+  80% {
+    opacity: var(--mote-opacity, 0.28);
+  }
+  100% {
+    transform: translate3d(var(--mote-drift, 16px), 420px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.falling-mote {
+  animation: fallingMote 18s linear infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-ken-burns,
+  .scroll-cue-line,
+  .img-skeleton,
+  .eq-bar,
+  .ambient-drift,
+  .ambient-drift-reverse,
+  .falling-mote {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+}
