@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
-import { siteConfig } from '../config/siteConfig';
+import { homeSeo } from '../config/seoConfig';
 import HeroVideo from '../components/home/HeroVideo';
 import Introduction from '../components/home/Introduction';
 import PhotographyCategories from '../components/home/PhotographyCategories';
@@ -14,7 +14,7 @@ import BookingCTA from '../components/home/BookingCTA';
 import VideoLightbox from '../components/video/VideoLightbox';
 
 export default function Home() {
-  useDocumentTitle('', siteConfig.description);
+  useDocumentTitle(homeSeo.title, homeSeo.description, { exactTitle: true });
   const [activeFilm, setActiveFilm] = useState(null);
 
   return (

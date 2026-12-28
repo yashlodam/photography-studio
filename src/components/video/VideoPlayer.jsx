@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
 import { Film } from 'lucide-react';
 import { resolveMediaUrl } from '../../utils/mediaUtils';
+import { getOptimizedImage } from '../../utils/imageVariants';
 
 export default function VideoPlayer({ src, poster, title, expectedPath }) {
   const [hasError, setHasError] = useState(false);
   const resolvedSrc = resolveMediaUrl(src);
-  const resolvedPoster = resolveMediaUrl(poster);
+  const resolvedPoster = getOptimizedImage(poster).src;
 
   if (!resolvedSrc || hasError) {
     return (

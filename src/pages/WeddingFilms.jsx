@@ -10,8 +10,8 @@ import BookingCTA from '../components/home/BookingCTA';
 
 export default function WeddingFilms() {
   useDocumentTitle(
-    'Wedding Films & Cinematography',
-    'Relive the emotions, celebrations and unforgettable moments through cinematic storytelling.'
+    'Wedding Films & Cinematography in Akola, Pune & Nashik',
+    'Watch wedding highlights, teasers, pre-wedding films, sangeet reels, and event cinematography edited with original audio by Saurabh Ingle Photography.'
   );
 
   const [activeCategory, setActiveCategory] = useState('all');

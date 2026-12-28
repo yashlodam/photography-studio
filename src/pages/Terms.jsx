@@ -5,7 +5,10 @@ import Container from '../components/common/Container';
 import SectionHeading from '../components/common/SectionHeading';
 
 export default function Terms() {
-  useDocumentTitle('Terms & Conditions', 'Website terms and conditions.');
+  useDocumentTitle(
+    'Terms & Conditions',
+    'Website terms and conditions for Saurabh Ingle Photography.'
+  );
 
   return (
     <section className="pt-32 sm:pt-40 pb-24 bg-[#F7F4EF]">

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Film, ArrowRight } from 'lucide-react';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
+import { categorySeoMap } from '../config/seoConfig';
 import { portfolioCategories, portfolioAlbums } from '../data/portfolioData';
 import Container from '../components/common/Container';
 import SectionHeading from '../components/common/SectionHeading';
@@ -14,10 +15,9 @@ import EmptyState from '../components/common/EmptyState';
 import BookingCTA from '../components/home/BookingCTA';
 
 export default function Portfolio({ initialCategory = 'all' }) {
-  useDocumentTitle(
-    'Portfolio',
-    'A collection of wedding stories, pre-wedding sessions, maternity, baby shower, newborn, portrait, and event photography.'
-  );
+  useDocumentTitle(categorySeoMap.all.title, categorySeoMap.all.description, {
+    exactTitle: true,
+  });
 
   const [activeCategory, setActiveCategory] = useState(initialCategory);
   const [activeSection, setActiveSection] = useState('All');

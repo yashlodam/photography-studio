@@ -20,8 +20,12 @@ export default function AlbumDetails() {
   const [activeFilm, setActiveFilm] = useState(null);
 
   useDocumentTitle(
-    album ? album.title : 'Album Not Found',
-    album ? album.description : 'Explore our photography stories and event collections.'
+    album ? `${album.title} — ${album.category}` : 'Album Not Found',
+    album ? album.description : 'Explore our photography stories and event collections.',
+    {
+      noindex: !album,
+      ogImage: album?.coverImage,
+    }
   );
 
   if (!album) {

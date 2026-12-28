@@ -20,7 +20,14 @@ export default function ServiceDetails() {
   const service = servicesData.find((s) => s.slug === serviceSlug);
   const [activeFilm, setActiveFilm] = useState(null);
 
-  useDocumentTitle(service ? service.title : 'Service Not Found', service?.intro);
+  useDocumentTitle(
+    service ? `${service.title} in Akola, Pune & Nashik` : 'Service Not Found',
+    service?.intro,
+    {
+      noindex: !service,
+      ogImage: service?.heroImage,
+    }
+  );
 
   if (!service) {
     return (

@@ -4,7 +4,9 @@ import Container from '../components/common/Container';
 import Button from '../components/common/Button';
 
 export default function NotFound() {
-  useDocumentTitle('Page Not Found');
+  useDocumentTitle('Page Not Found', 'The page you requested could not be found.', {
+    noindex: true,
+  });
 
   return (
     <section className="min-h-[80vh] flex items-center pt-28 pb-20 bg-[#F7F4EF]">

@@ -11,8 +11,8 @@ import BookingCTA from '../components/home/BookingCTA';
 
 export default function Services() {
   useDocumentTitle(
-    'Services',
-    'Wedding photography, cinematography, pre-wedding films, maternity, baby shower, newborn, birthday, corporate, and event photography services.'
+    'Photography & Cinematography Services in Akola, Pune & Nashik',
+    'Wedding photography, cinematic wedding films, pre-wedding shoots, maternity, baby shower, newborn, birthday, portrait, and event photography services by Saurabh Ingle Photography.'
   );
 
   return (

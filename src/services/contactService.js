@@ -72,19 +72,52 @@ export async function submitBookingEnquiry(payload) {
   }
 }
 
-export function formatEnquirySummaryMessage(form) {
-  const lines = [
-    `Hello ${siteConfig.studioName || ''},`.trim(),
-    'I would like to enquire about photography/cinematography services:',
-    form.fullName ? `• Name: ${form.fullName}` : null,
-    form.phone ? `• Phone: ${form.phone}` : null,
-    form.email ? `• Email: ${form.email}` : null,
-    form.service ? `• Service: ${form.service}` : null,
-    form.eventDate ? `• Event Date: ${form.eventDate}` : null,
-    form.eventLocation ? `• Location: ${form.eventLocation}` : null,
-    form.budget ? `• Budget Range: ${form.budget}` : null,
-    form.message ? `• Details: ${form.message}` : null,
-  ].filter(Boolean);
+export function formatEnquirySummaryMessage(form = {}) {
+  const fullName = String(form.fullName ?? '').trim();
+  const phone = String(form.phone ?? '').trim();
+  const email = String(form.email ?? '').trim();
+  const service = String(form.service ?? '').trim();
+  const eventDate = String(form.eventDate ?? '').trim();
+  const eventLocation = String(form.eventLocation ?? '').trim();
+  const budget = String(form.budget ?? '').trim() || 'Not specified';
+  const requirements = String(form.message ?? '').trim() || 'No additional requirements';
 
-  return lines.join('\n');
+  return [
+    'NEW BOOKING ENQUIRY',
+    '━━━━━━━━━━━━━━━━━━━━',
+    '',
+    'Hello! I would like to enquire about your photography services.',
+    '',
+    'CUSTOMER DETAILS',
+    '',
+    `Full Name: ${fullName}`,
+    '',
+    `Mobile Number: ${phone}`,
+    '',
+    `Email Address: ${email}`,
+    '',
+    'PHOTOGRAPHY DETAILS',
+    '',
+    `Photography Service: ${service}`,
+    '',
+    `Event Date: ${eventDate}`,
+    '',
+    `Event Location: ${eventLocation}`,
+    '',
+    'BUDGET DETAILS',
+    '',
+    `Approximate Budget: ${budget}`,
+    '',
+    'ADDITIONAL REQUIREMENTS',
+    '',
+    requirements,
+    '',
+    '━━━━━━━━━━━━━━━━━━━━',
+    '',
+    'I am interested in discussing the availability and packages for this photography service.',
+    '',
+    'Please contact me to discuss further details.',
+    '',
+    'Thank you!',
+  ].join('\n');
 }

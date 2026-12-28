@@ -3,6 +3,7 @@ import { Link, useParams, useNavigate } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Film, ArrowRight } from 'lucide-react';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
+import { categorySeoMap } from '../config/seoConfig';
 import { portfolioCategories, portfolioAlbums } from '../data/portfolioData';
 import Container from '../components/common/Container';
 import SectionHeading from '../components/common/SectionHeading';
@@ -21,7 +22,11 @@ export default function CategoryPortfolio({ forcedCategory }) {
   const currentCategory =
     portfolioCategories.find((c) => c.slug === activeSlug) || portfolioCategories[0];
 
-  useDocumentTitle(currentCategory.label, currentCategory.description);
+  const seoEntry = categorySeoMap[activeSlug] || {
+    title: `${currentCategory.label} | Saurabh Ingle Photography`,
+    description: currentCategory.description,
+  };
+  useDocumentTitle(seoEntry.title, seoEntry.description, { exactTitle: true });
 
   const [activeSection, setActiveSection] = useState('All');
   const [lightboxIndex, setLightboxIndex] = useState(null);

@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
-import { resolveMediaUrl } from '../../utils/mediaUtils';
+import { getOptimizedImage } from '../../utils/imageVariants';
 
 export default function PhotoLightbox({ photos = [], currentIndex, onClose, onNavigate }) {
   const isOpen = currentIndex !== null && currentIndex >= 0 && currentIndex < photos.length;
@@ -95,7 +95,7 @@ export default function PhotoLightbox({ photos = [], currentIndex, onClose, onNa
             <AnimatePresence mode="wait">
               <motion.img
                 key={currentPhoto.id || currentPhoto.src}
-                src={resolveMediaUrl(currentPhoto.src)}
+                src={getOptimizedImage(currentPhoto.src).src}
                 alt={currentPhoto.alt || ''}
                 initial={{ opacity: 0, scale: 0.97 }}
                 animate={{ opacity: 1, scale: 1 }}

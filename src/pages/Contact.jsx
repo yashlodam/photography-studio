@@ -8,8 +8,8 @@ import BookingForm from '../components/booking/BookingForm';
 
 export default function Contact() {
   useDocumentTitle(
-    'Contact & Book a Shoot',
-    'Enquire about availability for weddings, pre-wedding sessions, maternity, baby shower, newborn, portrait, and event photography.'
+    'Contact & Book a Shoot in Akola, Pune & Nashik',
+    'Enquire directly via WhatsApp or email to check availability for weddings, pre-wedding films, maternity, baby shower, newborn, portrait, and event photography with Saurabh Ingle Photography.'
   );
 
   const location = useLocation();

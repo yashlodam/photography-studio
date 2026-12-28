@@ -1,10 +1,6 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { Loader2, AlertCircle, MessageCircle, Mail } from 'lucide-react';
-import {
-  submitBookingEnquiry,
-  formatEnquirySummaryMessage,
-} from '../../services/contactService';
+import { formatEnquirySummaryMessage } from '../../services/contactService';
 import { buildWhatsAppUrl } from '../../utils/mediaUtils';
 import { siteConfig } from '../../config/siteConfig';
 import Button from '../common/Button';
@@ -37,11 +33,10 @@ const initialForm = {
 };
 
 export default function BookingForm({ defaultService = '' }) {
-  const navigate = useNavigate();
   const [form, setForm] = useState({ ...initialForm, service: defaultService });
   const [errors, setErrors] = useState({});
   const [submitting, setSubmitting] = useState(false);
-  const [submitState, setSubmitState] = useState(null); // { type: 'error'|'unconfigured', message }
+  const [submitState, setSubmitState] = useState(null); // { type: 'whatsapp'|'unconfigured'|'error', message }
 
   const validate = () => {
     const next = {};
@@ -79,31 +74,40 @@ export default function BookingForm({ defaultService = '' }) {
     }
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
+    if (submitting) return;
     if (!validate()) return;
 
     setSubmitting(true);
     setSubmitState(null);
 
-    const result = await submitBookingEnquiry(form);
-    setSubmitting(false);
+    const whatsappMessage = formatEnquirySummaryMessage(form);
+    const whatsappURL = buildWhatsAppUrl(whatsappMessage);
 
-    if (result.ok) {
-      navigate('/thank-you', {
-        state: {
-          name: form.fullName,
-          service: form.service,
-          eventDate: form.eventDate,
-        },
+    if (!whatsappURL) {
+      setSubmitting(false);
+      setSubmitState({
+        type: 'unconfigured',
+        message:
+          'WhatsApp contact number is not configured yet. Please reach out directly via email to discuss your date.',
       });
       return;
     }
 
+    // Open WhatsApp synchronously from the user submit gesture to avoid popup blocking
+    window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+
+    // Keep form filled and provide truthful feedback (cannot verify whether Send was pressed in WhatsApp)
     setSubmitState({
-      type: result.status === 'unconfigured' ? 'unconfigured' : 'error',
-      message: result.message,
+      type: 'whatsapp',
+      message:
+        'WhatsApp has been opened with your prefilled booking details. Please review the message and press Send in WhatsApp to share your enquiry. If WhatsApp did not open, use the button below.',
     });
+
+    setTimeout(() => {
+      setSubmitting(false);
+    }, 600);
   };
 
   const summaryMessage = formatEnquirySummaryMessage(form);

@@ -5,7 +5,10 @@ import Container from '../components/common/Container';
 import SectionHeading from '../components/common/SectionHeading';
 
 export default function PrivacyPolicy() {
-  useDocumentTitle('Privacy Policy', 'Privacy policy for our photography and cinematography studio.');
+  useDocumentTitle(
+    'Privacy Policy',
+    'Privacy policy explaining how Saurabh Ingle Photography handles booking enquiry and website information.'
+  );
 
   return (
     <section className="pt-32 sm:pt-40 pb-24 bg-[#F7F4EF]">

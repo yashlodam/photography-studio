@@ -21,10 +21,10 @@ export const siteConfig = {
   // Hero Media Configuration
   // Drop a 12–20s compressed H.264 MP4 montage at public/videos/home/hero-montage.mp4
   // Optional: supply a vertical (9:16 or 4:5) mobile cut at heroVideoMobile for zero-crop phones.
-  heroVideo: '/videos/weddings/maharashtrian-wedding/wedding-rituals-film.mp4',
+  heroVideo: '/videos/home/hero-rituals-hd.mp4',
   heroVideoMobile: '', // e.g. '/videos/home/hero-montage-mobile.mp4'
   expectedHeroVideoPath: '/videos/home/hero-montage.mp4',
-  heroPoster: '/images/home/hero-video-poster.jpg',
+  heroPoster: '/images/home/hero-rituals-poster.jpg',
 
   // Optional factual booking notice shown subtly in the hero spread (leave empty until confirmed)
   bookingStatus: '', // e.g. 'Now Booking 2027'
@@ -47,8 +47,8 @@ export const siteConfig = {
     youtube: '',
   },
 
-  // Website URL for SEO / Canonical metadata
-  siteUrl: '',
+  // Website URL for SEO / Canonical metadata (update when your real domain is live)
+  siteUrl: 'https://your-studio-domain.com',
 
   // Optional Feature Flags
   features: {

@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import Button from '../common/Button';
 import FloatingLightMotes from '../common/FloatingLightMotes';
-import { resolveMediaUrl } from '../../utils/mediaUtils';
+import { getOptimizedImage } from '../../utils/imageVariants';
 
 export default function BookingCTA({
   title = "Let's Create Memories That Last Forever.",
@@ -12,14 +12,22 @@ export default function BookingCTA({
   secondaryLabel = 'View Packages',
   secondaryTo = '/packages',
 }) {
+  const ctaImage = getOptimizedImage('/images/portfolio/pre-wedding/hills-pre-wedding/img-2867.jpeg');
+
   return (
     <section className="relative py-24 sm:py-32 lg:py-36 overflow-hidden bg-[#1D1B19] text-[#FFFFFF]">
-      <img
-        src={resolveMediaUrl('/images/portfolio/pre-wedding/hills-pre-wedding/img-2867.jpeg')}
-        alt="Couple holding hands joyfully across misty Sahyadri green hills captured by Saurabh Ingle"
-        loading="lazy"
-        className="absolute inset-0 w-full h-full object-cover object-center opacity-55"
-      />
+      <picture className="absolute inset-0 w-full h-full">
+        {ctaImage.srcSet && (
+          <source type="image/webp" srcSet={ctaImage.srcSet} sizes="100vw" />
+        )}
+        <img
+          src={ctaImage.src}
+          alt="Couple holding hands joyfully across misty Sahyadri green hills captured by Saurabh Ingle"
+          loading="lazy"
+          decoding="async"
+          className="w-full h-full object-cover object-center opacity-55"
+        />
+      </picture>
       <div
         aria-hidden="true"
         className="absolute inset-0 bg-gradient-to-t from-[#1D1B19]/88 via-[#1D1B19]/58 to-[#1D1B19]/75"

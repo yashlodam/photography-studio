@@ -1,0 +1,912 @@
+{
+  "/images/about/experience-couple.jpg": {
+    "w1600": "/images-opt/images/about/experience-couple.webp",
+    "width": 374,
+    "height": 246,
+    "w800": null,
+    "w800_width": 374
+  },
+  "/images/about/saurabh-ingle.jpg": {
+    "w1600": "/images-opt/images/about/saurabh-ingle.webp",
+    "width": 900,
+    "height": 1600,
+    "w800": "/images-opt/images/about/saurabh-ingle-800.webp",
+    "w800_width": 675
+  },
+  "/images/about/skills-couple.jpg": {
+    "w1600": "/images-opt/images/about/skills-couple.webp",
+    "width": 225,
+    "height": 208,
+    "w800": null,
+    "w800_width": 225
+  },
+  "/images/home/about-studio.jpg": {
+    "w1600": "/images-opt/images/home/about-studio.webp",
+    "width": 864,
+    "height": 1152,
+    "w800": "/images-opt/images/home/about-studio-800.webp",
+    "w800_width": 800
+  },
+  "/images/home/hero-poster.jpg": {
+    "w1600": "/images-opt/images/home/hero-poster.webp",
+    "width": 1344,
+    "height": 756,
+    "w800": "/images-opt/images/home/hero-poster-800.webp",
+    "w800_width": 800
+  },
+  "/images/home/hero-video-poster.jpg": {
+    "w1600": "/images-opt/images/home/hero-video-poster.webp",
+    "width": 1278,
+    "height": 654,
+    "w800": "/images-opt/images/home/hero-video-poster-800.webp",
+    "w800_width": 800
+  },
+  "/images/home/intro-editorial.jpeg": {
+    "w1600": "/images-opt/images/home/intro-editorial.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/home/intro-editorial-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/ahilya-first-birthday/img-2930.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2930.webp",
+    "width": 1170,
+    "height": 1560,
+    "w800": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2930-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/ahilya-first-birthday/img-2931.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2931.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2931-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/ahilya-first-birthday/img-2932.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2932.webp",
+    "width": 853,
+    "height": 1137,
+    "w800": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2932-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/ahilya-first-birthday/img-2933.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2933.webp",
+    "width": 1203,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2933-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/ahilya-first-birthday/img-2934.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2934.webp",
+    "width": 853,
+    "height": 1137,
+    "w800": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2934-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/ahilya-first-birthday/img-2936.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2936.webp",
+    "width": 853,
+    "height": 1137,
+    "w800": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2936-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/ahilya-first-birthday/img-2937.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2937.webp",
+    "width": 853,
+    "height": 1137,
+    "w800": "/images-opt/images/portfolio/birthdays/ahilya-first-birthday/img-2937-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/cake-smash-story/birthday-pink-one-cake.jpg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/cake-smash-story/birthday-pink-one-cake.webp",
+    "width": 668,
+    "height": 712,
+    "w800": null,
+    "w800_width": 668
+  },
+  "/images/portfolio/birthdays/cake-smash-story/birthday-rainbow-cake-smash.jpg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/cake-smash-story/birthday-rainbow-cake-smash.webp",
+    "width": 650,
+    "height": 712,
+    "w800": null,
+    "w800_width": 650
+  },
+  "/images/portfolio/birthdays/turning-one-birthday/img-2938.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2938.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2938-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/turning-one-birthday/img-2941.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2941.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2941-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/turning-one-birthday/img-2942.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2942.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2942-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/turning-one-birthday/img-2944.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2944.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2944-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/turning-one-birthday/img-2945.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2945.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2945-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/turning-one-birthday/img-2946.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2946.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2946-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/turning-one-birthday/img-2947.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2947.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2947-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/birthdays/turning-one-birthday/img-2948.jpeg": {
+    "w1600": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2948.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/birthdays/turning-one-birthday/img-2948-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/engagement/jinisha-swapnil-engagement/img-2908.jpeg": {
+    "w1600": "/images-opt/images/portfolio/engagement/jinisha-swapnil-engagement/img-2908.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/engagement/jinisha-swapnil-engagement/img-2908-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/engagement/jinisha-swapnil-engagement/img-2909.jpeg": {
+    "w1600": "/images-opt/images/portfolio/engagement/jinisha-swapnil-engagement/img-2909.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/engagement/jinisha-swapnil-engagement/img-2909-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/engagement/jinisha-swapnil-engagement/img-2911.jpeg": {
+    "w1600": "/images-opt/images/portfolio/engagement/jinisha-swapnil-engagement/img-2911.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/engagement/jinisha-swapnil-engagement/img-2911-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/engagement/jinisha-swapnil-engagement/img-2912.jpeg": {
+    "w1600": "/images-opt/images/portfolio/engagement/jinisha-swapnil-engagement/img-2912.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/engagement/jinisha-swapnil-engagement/img-2912-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/engagement/ring-exchange-engagement/img-2916.jpeg": {
+    "w1600": "/images-opt/images/portfolio/engagement/ring-exchange-engagement/img-2916.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/engagement/ring-exchange-engagement/img-2916-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/engagement/ring-exchange-engagement/img-2917.jpeg": {
+    "w1600": "/images-opt/images/portfolio/engagement/ring-exchange-engagement/img-2917.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/engagement/ring-exchange-engagement/img-2917-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/engagement/ring-exchange-engagement/img-2918.jpeg": {
+    "w1600": "/images-opt/images/portfolio/engagement/ring-exchange-engagement/img-2918.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/engagement/ring-exchange-engagement/img-2918-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/engagement/ring-exchange-engagement/img-2919.jpeg": {
+    "w1600": "/images-opt/images/portfolio/engagement/ring-exchange-engagement/img-2919.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/engagement/ring-exchange-engagement/img-2919-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/engagement/ring-exchange-engagement/img-2920.jpeg": {
+    "w1600": "/images-opt/images/portfolio/engagement/ring-exchange-engagement/img-2920.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/engagement/ring-exchange-engagement/img-2920-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/engagement/ring-exchange-engagement/img-2921.jpeg": {
+    "w1600": "/images-opt/images/portfolio/engagement/ring-exchange-engagement/img-2921.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/engagement/ring-exchange-engagement/img-2921-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/events/sanant-sakshi-reception/img-2850.jpeg": {
+    "w1600": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2850.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2850-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/events/sanant-sakshi-reception/img-2851.jpeg": {
+    "w1600": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2851.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2851-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/events/sanant-sakshi-reception/img-2852.jpeg": {
+    "w1600": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2852.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2852-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/events/sanant-sakshi-reception/img-2855.jpeg": {
+    "w1600": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2855.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2855-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/events/sanant-sakshi-reception/img-2856.jpeg": {
+    "w1600": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2856.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2856-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/events/sanant-sakshi-reception/img-2857.jpeg": {
+    "w1600": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2857.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2857-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/events/sanant-sakshi-reception/img-2858.jpeg": {
+    "w1600": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2858.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2858-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/events/sanant-sakshi-reception/img-2860.jpeg": {
+    "w1600": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2860.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2860-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/events/sanant-sakshi-reception/img-2862.jpeg": {
+    "w1600": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2862.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2862-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/events/sanant-sakshi-reception/img-2863.jpeg": {
+    "w1600": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2863.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2863-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/events/sanant-sakshi-reception/img-2864.jpeg": {
+    "w1600": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2864.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/events/sanant-sakshi-reception/img-2864-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/family/golden-hour-family/img-2924.webp": {
+    "w1600": "/images-opt/images/portfolio/family/golden-hour-family/img-2924.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/family/golden-hour-family/img-2924-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/family/golden-hour-family/img-2925.webp": {
+    "w1600": "/images-opt/images/portfolio/family/golden-hour-family/img-2925.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/family/golden-hour-family/img-2925-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/family/golden-hour-family/img-2926.webp": {
+    "w1600": "/images-opt/images/portfolio/family/golden-hour-family/img-2926.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/family/golden-hour-family/img-2926-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/family/golden-hour-family/img-2927.webp": {
+    "w1600": "/images-opt/images/portfolio/family/golden-hour-family/img-2927.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/family/golden-hour-family/img-2927-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/family/golden-hour-family/img-2928.webp": {
+    "w1600": "/images-opt/images/portfolio/family/golden-hour-family/img-2928.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/family/golden-hour-family/img-2928-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/family/golden-hour-family/img-2929.webp": {
+    "w1600": "/images-opt/images/portfolio/family/golden-hour-family/img-2929.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/family/golden-hour-family/img-2929-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/maternity-story-01/cover.jpg": {
+    "w1600": "/images-opt/images/portfolio/maternity/maternity-story-01/cover.webp",
+    "width": 864,
+    "height": 1152,
+    "w800": "/images-opt/images/portfolio/maternity/maternity-story-01/cover-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/maternity-story-01/maternity-denim-couple.jpg": {
+    "w1600": "/images-opt/images/portfolio/maternity/maternity-story-01/maternity-denim-couple.webp",
+    "width": 994,
+    "height": 682,
+    "w800": "/images-opt/images/portfolio/maternity/maternity-story-01/maternity-denim-couple-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/maternity-story-01/maternity-orange-tulle-couple.jpg": {
+    "w1600": "/images-opt/images/portfolio/maternity/maternity-story-01/maternity-orange-tulle-couple.webp",
+    "width": 1050,
+    "height": 682,
+    "w800": "/images-opt/images/portfolio/maternity/maternity-story-01/maternity-orange-tulle-couple-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/maternity-story-01/maternity-studio-blue-gown.jpg": {
+    "w1600": "/images-opt/images/portfolio/maternity/maternity-story-01/maternity-studio-blue-gown.webp",
+    "width": 996,
+    "height": 682,
+    "w800": "/images-opt/images/portfolio/maternity/maternity-story-01/maternity-studio-blue-gown-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/maternity-story-01/maternity-teal-saree.jpg": {
+    "w1600": "/images-opt/images/portfolio/maternity/maternity-story-01/maternity-teal-saree.webp",
+    "width": 998,
+    "height": 626,
+    "w800": "/images-opt/images/portfolio/maternity/maternity-story-01/maternity-teal-saree-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/newborn/newborn-story-01/newborn-blue-painter.jpg": {
+    "w1600": "/images-opt/images/portfolio/newborn/newborn-story-01/newborn-blue-painter.webp",
+    "width": 1048,
+    "height": 626,
+    "w800": "/images-opt/images/portfolio/newborn/newborn-story-01/newborn-blue-painter-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/newborn/newborn-story-01/newborn-cherry-hammock.jpg": {
+    "w1600": "/images-opt/images/portfolio/newborn/newborn-story-01/newborn-cherry-hammock.webp",
+    "width": 1002,
+    "height": 712,
+    "w800": "/images-opt/images/portfolio/newborn/newborn-story-01/newborn-cherry-hammock-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/newborn/newborn-story-01/newborn-red-floral.jpg": {
+    "w1600": "/images-opt/images/portfolio/newborn/newborn-story-01/newborn-red-floral.webp",
+    "width": 994,
+    "height": 626,
+    "w800": "/images-opt/images/portfolio/newborn/newborn-story-01/newborn-red-floral-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/newborn/newborn-story-01/newborn-sunflower-knit.jpg": {
+    "w1600": "/images-opt/images/portfolio/newborn/newborn-story-01/newborn-sunflower-knit.webp",
+    "width": 706,
+    "height": 712,
+    "w800": null,
+    "w800_width": 706
+  },
+  "/images/portfolio/pre-wedding/coastal-pre-wedding/img-2887.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2887.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2887-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/coastal-pre-wedding/img-2890.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2890.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2890-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/coastal-pre-wedding/img-2891.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2891.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2891-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/coastal-pre-wedding/img-2892.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2892.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2892-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/coastal-pre-wedding/img-2893.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2893.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2893-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/coastal-pre-wedding/img-2894.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2894.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2894-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/coastal-pre-wedding/img-2895.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2895.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/coastal-pre-wedding/img-2895-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/hills-pre-wedding/img-2867.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2867.webp",
+    "width": 1600,
+    "height": 1279,
+    "w800": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2867-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/hills-pre-wedding/img-2869.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2869.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2869-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/hills-pre-wedding/img-2870.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2870.webp",
+    "width": 1600,
+    "height": 1279,
+    "w800": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2870-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/hills-pre-wedding/img-2871.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2871.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2871-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/hills-pre-wedding/img-2872.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2872.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2872-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/hills-pre-wedding/img-2873.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2873.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2873-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/hills-pre-wedding/img-2874.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2874.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/hills-pre-wedding/img-2874-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2900.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2900.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2900-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2901.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2901.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2901-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2902.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2902.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2902-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2904.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2904.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2904-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2906.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2906.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2906-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2907.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2907.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2907-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/temple-pre-wedding/img-2876.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/temple-pre-wedding/img-2876.webp",
+    "width": 1281,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/temple-pre-wedding/img-2876-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/temple-pre-wedding/img-2877.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/temple-pre-wedding/img-2877.webp",
+    "width": 1281,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/temple-pre-wedding/img-2877-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/temple-pre-wedding/img-2880.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/temple-pre-wedding/img-2880.webp",
+    "width": 1281,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/temple-pre-wedding/img-2880-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/temple-pre-wedding/img-2881.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/temple-pre-wedding/img-2881.webp",
+    "width": 1281,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/temple-pre-wedding/img-2881-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/temple-pre-wedding/img-2882.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/temple-pre-wedding/img-2882.webp",
+    "width": 1281,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/temple-pre-wedding/img-2882-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/pre-wedding/temple-pre-wedding/img-2885.jpeg": {
+    "w1600": "/images-opt/images/portfolio/pre-wedding/temple-pre-wedding/img-2885.webp",
+    "width": 1281,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/pre-wedding/temple-pre-wedding/img-2885-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/professional/portraits-story-01/portrait-hall-blazer.jpg": {
+    "w1600": "/images-opt/images/portfolio/professional/portraits-story-01/portrait-hall-blazer.webp",
+    "width": 765,
+    "height": 1020,
+    "w800": null,
+    "w800_width": 765
+  },
+  "/images/portfolio/professional/portraits-story-01/portrait-outdoor-blazer.jpg": {
+    "w1600": "/images-opt/images/portfolio/professional/portraits-story-01/portrait-outdoor-blazer.webp",
+    "width": 960,
+    "height": 1280,
+    "w800": "/images-opt/images/portfolio/professional/portraits-story-01/portrait-outdoor-blazer-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/professional/portraits-story-01/portrait-white-shirt.jpg": {
+    "w1600": "/images-opt/images/portfolio/professional/portraits-story-01/portrait-white-shirt.webp",
+    "width": 960,
+    "height": 1280,
+    "w800": "/images-opt/images/portfolio/professional/portraits-story-01/portrait-white-shirt-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/green-silk-wedding/img-2819.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2819.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2819-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/green-silk-wedding/img-2820.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2820.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2820-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/green-silk-wedding/img-2821.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2821.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2821-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/green-silk-wedding/img-2822.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2822.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2822-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/green-silk-wedding/img-2823.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2823.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2823-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/green-silk-wedding/img-2824.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2824.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2824-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/green-silk-wedding/img-2825.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2825.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2825-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/green-silk-wedding/img-2826.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2826.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2826-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/green-silk-wedding/img-2827.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2827.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/green-silk-wedding/img-2827-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/haldi-celebration/img-2837.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/haldi-celebration/img-2837.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/haldi-celebration/img-2837-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/haldi-celebration/img-2838.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/haldi-celebration/img-2838.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/haldi-celebration/img-2838-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/haldi-celebration/img-2839.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/haldi-celebration/img-2839.webp",
+    "width": 1012,
+    "height": 1350,
+    "w800": "/images-opt/images/portfolio/weddings/haldi-celebration/img-2839-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/haldi-celebration/img-2840.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/haldi-celebration/img-2840.webp",
+    "width": 1012,
+    "height": 1350,
+    "w800": "/images-opt/images/portfolio/weddings/haldi-celebration/img-2840-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/haldi-celebration/img-2841.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/haldi-celebration/img-2841.webp",
+    "width": 1012,
+    "height": 1350,
+    "w800": "/images-opt/images/portfolio/weddings/haldi-celebration/img-2841-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/haldi-celebration/img-2842.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/haldi-celebration/img-2842.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/haldi-celebration/img-2842-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/maharashtrian-wedding/img-2830.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2830.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2830-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/maharashtrian-wedding/img-2831.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2831.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2831-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/maharashtrian-wedding/img-2832.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2832.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2832-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/maharashtrian-wedding/img-2833.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2833.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2833-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/maharashtrian-wedding/img-2834.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2834.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2834-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/maharashtrian-wedding/img-2835.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2835.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2835-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/maharashtrian-wedding/img-2836.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2836.webp",
+    "width": 1200,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/maharashtrian-wedding/img-2836-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/tulsi-harsh-wedding/img-2844.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/tulsi-harsh-wedding/img-2844.webp",
+    "width": 1289,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/tulsi-harsh-wedding/img-2844-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/tulsi-harsh-wedding/img-2845.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/tulsi-harsh-wedding/img-2845.webp",
+    "width": 1289,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/tulsi-harsh-wedding/img-2845-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/tulsi-harsh-wedding/img-2846.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/tulsi-harsh-wedding/img-2846.webp",
+    "width": 1289,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/tulsi-harsh-wedding/img-2846-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/weddings/tulsi-harsh-wedding/img-2847.jpeg": {
+    "w1600": "/images-opt/images/portfolio/weddings/tulsi-harsh-wedding/img-2847.webp",
+    "width": 1289,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/weddings/tulsi-harsh-wedding/img-2847-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/baraat-reel-2897-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/baraat-reel-2897-thumb.webp",
+    "width": 1280,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/baraat-reel-2897-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/event-film-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/event-film-thumb.webp",
+    "width": 1080,
+    "height": 608,
+    "w800": "/images-opt/thumbnails/films/event-film-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/prewedding-film-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/prewedding-film-thumb.webp",
+    "width": 1280,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/prewedding-film-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/reception-entry-2896-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/reception-entry-2896-thumb.webp",
+    "width": 1280,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/reception-entry-2896-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/reception-film-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/reception-film-thumb.webp",
+    "width": 1278,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/reception-film-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/sangeet-dance-2810-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/sangeet-dance-2810-thumb.webp",
+    "width": 1278,
+    "height": 666,
+    "w800": "/images-opt/thumbnails/films/sangeet-dance-2810-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/sangeet-pyro-2811-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/sangeet-pyro-2811-thumb.webp",
+    "width": 1278,
+    "height": 682,
+    "w800": "/images-opt/thumbnails/films/sangeet-pyro-2811-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/wedding-couple-2806-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/wedding-couple-2806-thumb.webp",
+    "width": 1278,
+    "height": 656,
+    "w800": "/images-opt/thumbnails/films/wedding-couple-2806-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/wedding-highlight-2816-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/wedding-highlight-2816-thumb.webp",
+    "width": 1278,
+    "height": 674,
+    "w800": "/images-opt/thumbnails/films/wedding-highlight-2816-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/wedding-highlight-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/wedding-highlight-thumb.webp",
+    "width": 1280,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/wedding-highlight-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/wedding-portrait-2808-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/wedding-portrait-2808-thumb.webp",
+    "width": 1278,
+    "height": 668,
+    "w800": "/images-opt/thumbnails/films/wedding-portrait-2808-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/wedding-rituals-2809-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/wedding-rituals-2809-thumb.webp",
+    "width": 1280,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/wedding-rituals-2809-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/wedding-teaser-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/wedding-teaser-thumb.webp",
+    "width": 1278,
+    "height": 678,
+    "w800": "/images-opt/thumbnails/films/wedding-teaser-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/wedding-varmala-2817-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/wedding-varmala-2817-thumb.webp",
+    "width": 960,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/wedding-varmala-2817-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/images/home/hero-rituals-poster.jpg": {
+    "w1600": "/images-opt/images/home/hero-rituals-poster.webp",
+    "width": 1920,
+    "height": 1080,
+    "w800": "/images-opt/images/home/hero-rituals-poster-800.webp",
+    "w800_width": 800
+  }
+}

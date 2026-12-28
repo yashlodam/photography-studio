@@ -12,7 +12,11 @@ export default function StoryDetails() {
   const { storySlug } = useParams();
   const story = storiesData.find((s) => s.slug === storySlug);
 
-  useDocumentTitle(story ? story.title : 'Story Not Found', story?.excerpt);
+  useDocumentTitle(story ? story.title : 'Story Not Found', story?.excerpt, {
+    noindex: !story,
+    ogImage: story?.coverImage,
+    ogType: 'article',
+  });
 
   if (!story) {
     return (
@@ -55,16 +59,29 @@ export default function StoryDetails() {
 
           <ImageWithLoader
             src={story.coverImage}
-            alt={story.title}
-            aspectRatio="16 / 10"
+            alt={story.coverAlt || story.title}
+            aspectRatio="4 / 5"
+            objectPosition={story.coverImage.includes('saurabh-ingle') ? 'center 68%' : 'center 22%'}
             loading="eager"
-            wrapperClassName="mb-12"
+            sizes="(max-width: 640px) 95vw, 760px"
+            wrapperClassName="mb-12 max-w-2xl mx-auto"
           />
 
           <div className="space-y-6 text-[16px] sm:text-[17px] leading-[1.95] text-[#292522]/90 font-light max-w-2xl mx-auto">
             {story.content.map((paragraph, i) => (
               <p key={i}>{paragraph}</p>
             ))}
+
+            {story.relatedAlbumTo && (
+              <div className="pt-6 border-t border-[#292522]/12">
+                <Link
+                  to={story.relatedAlbumTo}
+                  className="text-[11px] uppercase tracking-[0.22em] text-[#292522] hover:text-[#9A8170] editorial-link"
+                >
+                  {story.relatedAlbumLabel || 'Explore Related Story'}
+                </Link>
+              </div>
+            )}
           </div>
         </Container>
       </article>

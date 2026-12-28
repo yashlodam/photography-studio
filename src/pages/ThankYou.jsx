@@ -6,7 +6,9 @@ import Container from '../components/common/Container';
 import Button from '../components/common/Button';
 
 export default function ThankYou() {
-  useDocumentTitle('Thank You', 'Your enquiry has been received by our studio.');
+  useDocumentTitle('Thank You', 'Thank you for reaching out to Saurabh Ingle Photography.', {
+    noindex: true,
+  });
   const { state } = useLocation();
 
   return (

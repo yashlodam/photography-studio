@@ -12,7 +12,7 @@ import BookingCTA from '../components/home/BookingCTA';
 export default function Stories() {
   useDocumentTitle(
     'Stories & Journal',
-    'Wedding stories, photography guides, styling reflections, and behind-the-scenes essays from our studio.'
+    'Wedding stories, photography guides, styling reflections, and behind-the-scenes essays from Saurabh Ingle Photography.'
   );
 
   return (
@@ -44,8 +44,9 @@ export default function Stories() {
                 >
                   <ImageWithLoader
                     src={story.coverImage}
-                    alt={story.title}
-                    aspectRatio={idx === 0 ? '4 / 3' : '4 / 5'}
+                    alt={story.coverAlt || story.title}
+                    aspectRatio="3 / 4"
+                    objectPosition={story.coverImage.includes('saurabh-ingle') ? 'center 70%' : 'center 20%'}
                     className="transition-transform duration-700 group-hover:scale-[1.045]"
                   />
                 </Link>

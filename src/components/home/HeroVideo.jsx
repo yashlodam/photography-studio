@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { siteConfig } from '../../config/siteConfig';
 import { resolveMediaUrl } from '../../utils/mediaUtils';
+import { getOptimizedImage } from '../../utils/imageVariants';
 import { formatDuration } from '../../utils/formatDuration';
 import { useScrollPosition } from '../../hooks/useScrollPosition';
 import Button from '../common/Button';
@@ -60,6 +61,16 @@ export default function HeroVideo() {
   const [isMobileViewport, setIsMobileViewport] = useState(() =>
     typeof window !== 'undefined' ? window.innerWidth < 640 : false
   );
+  // Respect Save-Data, slow 2G connections, and prefers-reduced-motion before auto-downloading hero video
+  const [userOptedInVideo, setUserOptedInVideo] = useState(false);
+  const [shouldAutoLoadVideo, setShouldAutoLoadVideo] = useState(() => {
+    if (typeof window === 'undefined') return true;
+    const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    const saveData = Boolean(conn?.saveData);
+    const slowNet = conn?.effectiveType === '2g' || conn?.effectiveType === 'slow-2g';
+    const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    return !saveData && !slowNet && !reduceMotion;
+  });
   const { scrollY } = useScrollPosition(40);
 
   useEffect(() => {
@@ -70,6 +81,16 @@ export default function HeroVideo() {
     return () => mq.removeEventListener?.('change', update);
   }, []);
 
+  useEffect(() => {
+    const rm = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+    if (!rm) return;
+    const onChange = (e) => {
+      if (e.matches) setShouldAutoLoadVideo(false);
+    };
+    rm.addEventListener?.('change', onChange);
+    return () => rm.removeEventListener?.('change', onChange);
+  }, []);
+
   const hasDedicatedMobileVideo = Boolean(siteConfig.heroVideoMobile);
   const activeVideoPath =
     isMobileViewport && hasDedicatedMobileVideo
@@ -77,8 +98,10 @@ export default function HeroVideo() {
       : siteConfig.heroVideo;
 
   const videoSrc = resolveMediaUrl(activeVideoPath);
-  const posterSrc = resolveMediaUrl(siteConfig.heroPoster);
-  const showVideo = Boolean(videoSrc) && !videoError;
+  const posterOpt = getOptimizedImage(siteConfig.heroPoster);
+  const posterSrc = posterOpt.src;
+  const allowVideoElement = shouldAutoLoadVideo || userOptedInVideo;
+  const showVideo = Boolean(videoSrc) && !videoError && allowVideoElement;
   const hideScrollCue = scrollY > 120;
 
   useEffect(() => {
@@ -312,8 +335,8 @@ export default function HeroVideo() {
   const stageHeightClasses = isFullscreen
     ? 'h-screen w-screen'
     : mobileFitMode === 'fill'
-    ? 'h-[37svh] min-h-[275px] max-h-[360px] sm:h-auto sm:min-h-0 sm:max-h-[calc(100svh-268px)] sm:aspect-[1278/654]'
-    : 'aspect-[1278/654] sm:max-h-[calc(100svh-268px)]';
+    ? 'h-[37svh] min-h-[275px] max-h-[360px] sm:h-auto sm:min-h-0 sm:max-h-[calc(100svh-250px)] sm:aspect-[16/9]'
+    : 'aspect-[16/9] sm:max-h-[calc(100svh-250px)]';
 
   return (
     <section
@@ -366,12 +389,28 @@ export default function HeroVideo() {
             {/* Matched Graded Video Poster (zero flash before playback starts) */}
             <img
               src={posterSrc}
-              alt="Wedding film preview frame"
+              width={posterOpt.width}
+              height={posterOpt.height}
+              alt="Wedding film preview frame by Saurabh Ingle Photography"
               fetchPriority="high"
+              decoding="sync"
               className={`absolute inset-0 w-full h-full ${mediaFitClasses} transition-opacity duration-500 ${
                 showVideo && videoReady ? 'opacity-0' : 'opacity-100'
               }`}
             />
+
+            {/* Manual Play button shown only when Save-Data / 2G / Reduced-Motion defers auto-download */}
+            {Boolean(videoSrc) && !videoError && !allowVideoElement && (
+              <button
+                type="button"
+                onClick={() => setUserOptedInVideo(true)}
+                aria-label="Play featured wedding film"
+                className="relative z-20 inline-flex items-center gap-2.5 px-5 py-3 bg-[#1D1B19]/75 hover:bg-[#9A8170] text-[#FFFFFF] border border-[#FFFFFF]/30 backdrop-blur-sm text-[11px] uppercase tracking-[0.22em] transition-colors cursor-pointer"
+              >
+                <Play className="w-4 h-4 fill-current" strokeWidth={1.5} />
+                <span>Play Film</span>
+              </button>
+            )}
 
             {/* Stabilized, Color-Graded Widescreen Video — ZERO overlays, ZERO tint */}
             {showVideo && (
@@ -745,9 +784,9 @@ export default function HeroVideo() {
                 <div className="space-y-1 sm:space-y-0 sm:flex sm:flex-wrap sm:items-center sm:gap-x-3 sm:gap-y-1">
                   <div className="flex items-center gap-2.5">
                     <span aria-hidden="true" className="w-5 sm:w-9 h-[1px] bg-[#9A8170] shrink-0" />
-                    <p className="text-[9.5px] sm:text-[10.5px] uppercase tracking-[0.26em] sm:tracking-[0.34em] text-[#9A8170] font-medium">
-                      {siteConfig.heroLabel}
-                    </p>
+                    <h1 className="text-[9.5px] sm:text-[10.5px] uppercase tracking-[0.26em] sm:tracking-[0.34em] text-[#9A8170] font-medium">
+                      Saurabh Ingle Photography
+                    </h1>
                   </div>
                   {siteConfig.location && (
                     <p className="pl-7.5 sm:pl-0 text-[9px] sm:text-[10px] uppercase tracking-[0.22em] text-[#766B63]">
@@ -762,7 +801,7 @@ export default function HeroVideo() {
                   )}
                 </div>
 
-                <h1 className="font-serif font-light text-[#292522] text-[2.1rem] sm:text-[clamp(2.65rem,4.5vw,4.3rem)] leading-[1.03] tracking-[-0.02em]">
+                <p className="font-serif font-light text-[#292522] text-[2.1rem] sm:text-[clamp(2.65rem,4.5vw,4.3rem)] leading-[1.03] tracking-[-0.02em]">
                   {headlineStart}
                   {headlineAccent && (
                     <>
@@ -772,7 +811,7 @@ export default function HeroVideo() {
                       </em>
                     </>
                   )}
-                </h1>
+                </p>
 
                 <div className="pt-0.5 sm:pt-1 flex flex-nowrap sm:flex-wrap items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar -mx-1 px-1 sm:mx-0 sm:px-0">
                   {disciplines.map((item) => (

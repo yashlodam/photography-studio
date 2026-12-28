@@ -10,8 +10,8 @@ import BookingCTA from '../components/home/BookingCTA';
 
 export default function Packages() {
   useDocumentTitle(
-    'Packages',
-    'Flexible Essential, Signature, and Premium photography and cinematography collections tailored to your occasion.'
+    'Photography Packages & Custom Quotes',
+    'Explore Essential, Signature, and Premium photography and cinematography coverage options from Saurabh Ingle Photography across Akola, Pune, and Nashik.'
   );
 
   const [activeTab, setActiveTab] = useState(packageCategories[0].id);

@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /thank-you
 
 Sitemap: https://your-studio-domain.com/sitemap.xml
