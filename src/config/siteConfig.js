@@ -47,8 +47,8 @@ export const siteConfig = {
     youtube: '',
   },
 
-  // Website URL for SEO / Canonical metadata (update when your real domain is live)
-  siteUrl: 'https://your-studio-domain.com',
+  // Website URL for SEO / Canonical metadata
+  siteUrl: 'https://saurabhinglephotography.vercel.app',
 
   // Optional Feature Flags
   features: {

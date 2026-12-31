@@ -10,7 +10,7 @@
 import { siteConfig } from './siteConfig';
 
 export const SEO_BRAND_NAME = 'Saurabh Ingle Photography';
-export const SEO_DEFAULT_DOMAIN = 'https://your-studio-domain.com';
+export const SEO_DEFAULT_DOMAIN = 'https://saurabhinglephotography.vercel.app';
 export const SEO_DEFAULT_OG_IMAGE = '/images/home/hero-video-poster.jpg';
 
 export function getCanonicalBaseUrl() {

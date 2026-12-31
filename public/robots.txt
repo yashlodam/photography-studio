@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thank-you
 
-Sitemap: https://your-studio-domain.com/sitemap.xml
+Sitemap: https://saurabhinglephotography.vercel.app/sitemap.xml
