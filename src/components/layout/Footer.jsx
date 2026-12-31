@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
+import { Mail, Phone, MapPin, MessageCircle, ArrowUpRight } from 'lucide-react';
 import { InstagramIcon, FacebookIcon, YoutubeIcon } from '../common/SocialIcons';
 import { siteConfig } from '../../config/siteConfig';
 import { buildWhatsAppUrl } from '../../utils/mediaUtils';
@@ -185,9 +185,32 @@ export default function Footer() {
 
         {/* Bottom Legal Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#E8DED2]/55 font-light">
-          <p>
-            &copy; {siteConfig.establishedYear} {siteConfig.copyrightName}. All rights reserved.
-          </p>
+          <div className="flex flex-col items-center sm:items-start gap-1.5 text-center sm:text-left">
+            <p>
+              &copy; {siteConfig.establishedYear} {siteConfig.copyrightName}. All rights reserved.
+            </p>
+            {siteConfig.developerName && (
+              <p className="text-[11px] tracking-[0.04em] text-[#E8DED2]/50">
+                Designed &amp; Developed by{' '}
+                {siteConfig.developerUrl ? (
+                  <a
+                    href={siteConfig.developerUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center gap-1 font-medium text-[#D4B08C] hover:text-[#F5E1C8] underline underline-offset-4 decoration-[#D4B08C]/45 hover:decoration-[#F5E1C8] transition-colors duration-300"
+                  >
+                    <span>{siteConfig.developerName}</span>
+                    <ArrowUpRight
+                      className="w-3 h-3 text-[#D4B08C] group-hover:text-[#F5E1C8] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                      strokeWidth={1.7}
+                    />
+                  </a>
+                ) : (
+                  <span className="font-medium text-[#D4B08C]">{siteConfig.developerName}</span>
+                )}
+              </p>
+            )}
+          </div>
           <div className="flex items-center gap-6">
             <Link to="/privacy-policy" className="hover:text-[#FFFFFF] transition-colors">
               Privacy Policy

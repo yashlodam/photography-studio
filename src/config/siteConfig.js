@@ -62,6 +62,8 @@ export const siteConfig = {
   // Legal / Footer
   copyrightName: 'SAURABH INGLE',
   establishedYear: new Date().getFullYear(),
+  developerName: 'Yash Lodam',
+  developerUrl: 'https://www.linkedin.com/in/yashlodam/',
 };
 
 export const isContactConfigured = () =>
