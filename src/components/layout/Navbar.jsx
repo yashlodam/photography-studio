@@ -39,7 +39,6 @@ const portfolioDropdownLinks = [
   { label: 'Maternity', to: '/portfolio/maternity' },
   { label: 'Baby Shower', to: '/portfolio/baby-shower' },
   { label: 'Newborn', to: '/portfolio/newborn' },
-  { label: 'Portraits', to: '/portfolio/professional' },
 ];
 
 export default function Navbar() {

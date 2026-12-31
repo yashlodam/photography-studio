@@ -30,7 +30,7 @@ export const siteConfig = {
   bookingStatus: '', // e.g. 'Now Booking 2027'
 
   // Contact Details
-  contactPhone: '+91 93566 00839',
+  contactPhone: '+91 92253 11078',
   whatsappNumber: '919225311078',
   whatsappDefaultMessage:
     'Hello Saurabh Ingle Studio! I visited your website and would love to enquire about photography and cinematography availability for my upcoming occasion.',

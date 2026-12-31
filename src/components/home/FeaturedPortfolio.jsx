@@ -11,8 +11,24 @@ import AlbumCard from '../gallery/AlbumCard';
 import Button from '../common/Button';
 import { getFeaturedAlbums } from '../../services/mediaService';
 
+// Distinct homepage showcase covers chosen directly from each album's own folder
+// so no photo repeats with "Explore Our World." or "Follow Our Journey."
+const uniqueHomeCovers = {
+  'maharashtrian-wedding': '/images/portfolio/weddings/maharashtrian-wedding/img-2834.jpeg',
+  'green-silk-wedding': '/images/portfolio/weddings/green-silk-wedding/img-2823.jpeg',
+  'tulsi-harsh-wedding': '/images/portfolio/weddings/tulsi-harsh-wedding/img-2845.jpeg',
+  'coastal-pre-wedding': '/images/portfolio/pre-wedding/coastal-pre-wedding/img-2890.jpeg',
+  'hills-pre-wedding': '/images/portfolio/pre-wedding/hills-pre-wedding/img-2873.jpeg',
+  'jinisha-swapnil-engagement': '/images/portfolio/engagement/jinisha-swapnil-engagement/img-2911.jpeg',
+};
+
 export default function FeaturedPortfolio() {
-  const featured = getFeaturedAlbums().slice(0, 6);
+  const featured = getFeaturedAlbums()
+    .slice(0, 6)
+    .map((album) => ({
+      ...album,
+      coverImage: uniqueHomeCovers[album.slug] || album.coverImage,
+    }));
   const swiperRef = useRef(null);
   const [activeIndex, setActiveIndex] = useState(0);
   const [isBeginning, setIsBeginning] = useState(true);

@@ -48,8 +48,8 @@ export const storiesData = [
     title: 'Behind the Lens: Why We Document the Quiet Moments',
     category: 'Studio Philosophy',
     date: '',
-    coverImage: '/images/about/saurabh-ingle.jpg',
-    coverAlt: 'Saurabh Ingle photographing an outdoor celebration with a telephoto lens',
+    coverImage: '/images/portfolio/weddings/green-silk-wedding/img-2820.jpeg',
+    coverAlt: 'Timeless black-and-white portrait of bride and groom sharing a quiet moment',
     relatedAlbumTo: '/about',
     relatedAlbumLabel: 'About Saurabh Ingle',
     excerpt:

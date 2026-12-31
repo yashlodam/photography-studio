@@ -96,11 +96,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://saurabhinglephotography.vercel.app/portfolio/professional</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://saurabhinglephotography.vercel.app/portfolio/weddings/maharashtrian-wedding</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -137,6 +132,11 @@
   </url>
   <url>
     <loc>https://saurabhinglephotography.vercel.app/portfolio/pre-wedding/sachin-sonali-pre-wedding</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saurabhinglephotography.vercel.app/portfolio/pre-wedding/mumbai-pre-wedding</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -197,11 +197,6 @@
   </url>
   <url>
     <loc>https://saurabhinglephotography.vercel.app/portfolio/newborn/newborn-story-01</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://saurabhinglephotography.vercel.app/portfolio/professional/portraits-story-01</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

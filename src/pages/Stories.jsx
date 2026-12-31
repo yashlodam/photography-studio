@@ -46,7 +46,7 @@ export default function Stories() {
                     src={story.coverImage}
                     alt={story.coverAlt || story.title}
                     aspectRatio="3 / 4"
-                    objectPosition={story.coverImage.includes('saurabh-ingle') ? 'center 70%' : 'center 20%'}
+                    objectPosition="center 20%"
                     className="transition-transform duration-700 group-hover:scale-[1.045]"
                   />
                 </Link>

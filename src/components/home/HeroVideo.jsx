@@ -319,10 +319,11 @@ export default function HeroVideo() {
   const disciplines = [
     { label: 'Weddings', to: '/portfolio/weddings' },
     { label: 'Pre-Wedding', to: '/portfolio/pre-wedding' },
+    { label: 'Engagement', to: '/portfolio/engagement' },
     { label: 'Maternity', to: '/portfolio/maternity' },
     { label: 'Baby Shower', to: '/portfolio/baby-shower' },
     { label: 'Newborn', to: '/portfolio/newborn' },
-    { label: 'Portraits & Events', to: '/portfolio/events' },
+    { label: 'Events', to: '/portfolio/events' },
   ];
 
   // Responsive object-fit: tall immersive fill on mobile (toggleable to full wide frame), always zero-crop on tablet/desktop & fullscreen
@@ -773,13 +774,13 @@ export default function HeroVideo() {
               className="pointer-events-none absolute -bottom-[1px] -right-[1px] w-3.5 h-3.5 sm:w-4 sm:h-4 border-b-2 border-r-2 border-[#9A8170]"
             />
 
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-7 lg:gap-0 items-center">
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-7 md:gap-0 items-center">
               {/* Left: Eyebrow (cleanly grouped, zero orphan word), Headline & Single-Row Swipe Discipline Tags */}
               <motion.div
                 initial={{ opacity: 0, y: 14 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.7, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-                className="lg:col-span-7 lg:pr-10 space-y-3 sm:space-y-4"
+                className="md:col-span-7 md:pr-8 lg:pr-10 space-y-3 sm:space-y-4"
               >
                 <div className="space-y-1 sm:space-y-0 sm:flex sm:flex-wrap sm:items-center sm:gap-x-3 sm:gap-y-1">
                   <div className="flex items-center gap-2.5">
@@ -831,7 +832,7 @@ export default function HeroVideo() {
                 initial={{ opacity: 0, y: 14 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.7, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
-                className="lg:col-span-5 lg:border-l lg:border-[#292522]/12 lg:pl-10 space-y-4 sm:space-y-5"
+                className="md:col-span-5 md:border-l md:border-[#292522]/12 md:pl-8 lg:pl-10 space-y-4 sm:space-y-5"
               >
                 <p className="text-[13px] sm:text-[15px] leading-[1.68] sm:leading-[1.82] text-[#766B63] font-light max-w-lg">
                   {siteConfig.description}
@@ -852,13 +853,17 @@ export default function HeroVideo() {
                     />
                   </Button>
                   <Button
-                    to="/contact"
+                    to="/films"
                     variant="secondary"
                     size="sm"
-                    className="w-full sm:w-auto min-h-[44px] sm:min-h-[46px] px-3 sm:px-7 text-[10px] sm:text-[11px] tracking-[0.16em] sm:tracking-[0.22em]"
+                    className="group w-full sm:w-auto min-h-[44px] sm:min-h-[46px] px-3 sm:px-7 text-[10px] sm:text-[11px] tracking-[0.16em] sm:tracking-[0.22em]"
                   >
-                    <span className="sm:hidden">Check Dates</span>
-                    <span className="hidden sm:inline">Check Date Availability</span>
+                    <Play
+                      className="w-3.5 h-3.5 shrink-0 transition-transform duration-300 group-hover:scale-110"
+                      strokeWidth={1.6}
+                    />
+                    <span className="sm:hidden">Films</span>
+                    <span className="hidden sm:inline">Watch Films</span>
                   </Button>
                 </div>
               </motion.div>

@@ -199,14 +199,14 @@ export default function About() {
               </div>
             </motion.div>
 
-            {/* Right: Real Owner Portrait Frame (Easy Drop-In Path: public/images/about/saurabh-ingle.jpg) */}
+            {/* Right: Editorial Studio Snapshot Card (replaces portrait photo, preserves all bio & stats) */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.85, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
               className="lg:col-span-5 flex flex-col items-center lg:items-end"
             >
-              <div className="relative w-full max-w-[400px] bg-[#FFFFFF]/70 border border-[#292522]/12 p-3 sm:p-4 shadow-[0_24px_60px_-28px_rgba(41,37,34,0.34)]">
+              <div className="relative w-full max-w-[440px] bg-[#FFFFFF]/80 border border-[#292522]/12 p-7 sm:p-9 shadow-[0_24px_60px_-28px_rgba(41,37,34,0.28)] space-y-6">
                 {/* Viewfinder corner marks */}
                 <span
                   aria-hidden="true"
@@ -225,19 +225,68 @@ export default function About() {
                   className="pointer-events-none absolute -bottom-[1px] -right-[1px] w-4 h-4 border-b-2 border-r-2 border-[#9A8170]"
                 />
 
-                <ImageWithLoader
-                  src="/images/about/saurabh-ingle.jpg"
-                  alt="Saurabh Ingle — Founder, Photographer and Videographer holding telephoto lens"
-                  aspectRatio="3 / 4"
-                  objectPosition="center 75%"
-                  loading="eager"
-                  fetchPriority="high"
-                  className="contrast-[1.03]"
-                />
+                <div className="flex items-center gap-3.5 pb-5 border-b border-[#292522]/10">
+                  <img
+                    src={siteConfig.logoPath}
+                    alt="SSI"
+                    className="h-9 w-auto object-contain shrink-0"
+                  />
+                  <span aria-hidden="true" className="h-7 w-[1px] bg-[#9A8170]/45" />
+                  <div>
+                    <p className="font-serif text-2xl font-light text-[#292522] leading-none">
+                      Studio Profile
+                    </p>
+                    <p className="text-[9px] uppercase tracking-[0.26em] text-[#9A8170] mt-1">
+                      Founder &amp; Lead Visual Storyteller
+                    </p>
+                  </div>
+                </div>
 
-                <div className="pt-3.5 pb-1 flex items-center justify-between gap-3 text-[9.5px] uppercase tracking-[0.22em]">
-                  <span className="text-[#292522] font-medium">Saurabh Ingle</span>
-                  <span className="text-[#9A8170]">Founder &amp; Lead</span>
+                <div className="space-y-4">
+                  <p className="text-[10px] uppercase tracking-[0.26em] text-[#9A8170] font-medium">
+                    Specializations
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {[
+                      'Weddings',
+                      'Pre-Wedding',
+                      'Engagement',
+                      'Cinematic Films',
+                      'Maternity',
+                      'Baby Shower',
+                      'Newborn',
+                      'Birthdays & Events',
+                    ].map((item) => (
+                      <span
+                        key={item}
+                        className="px-3 py-1.5 bg-[#F7F4EF] border border-[#292522]/12 text-[10px] uppercase tracking-[0.16em] text-[#292522]/85"
+                      >
+                        {item}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="pt-5 border-t border-[#292522]/10 space-y-2.5 text-sm font-light text-[#766B63]">
+                  <div className="flex items-center justify-between gap-4">
+                    <span className="text-[10px] uppercase tracking-[0.22em]">Service Areas</span>
+                    <span className="text-[#292522] text-right">{siteConfig.location}</span>
+                  </div>
+                  <div className="flex items-center justify-between gap-4">
+                    <span className="text-[10px] uppercase tracking-[0.22em]">Experience</span>
+                    <span className="text-[#292522]">Since 2019 · 250+ Projects</span>
+                  </div>
+                  {siteConfig.contactPhone && (
+                    <div className="flex items-center justify-between gap-4">
+                      <span className="text-[10px] uppercase tracking-[0.22em]">Direct Call</span>
+                      <a
+                        href={`tel:${siteConfig.contactPhone.replace(/\s+/g, '')}`}
+                        className="text-[#292522] hover:text-[#9A8170] transition-colors"
+                      >
+                        {siteConfig.contactPhone}
+                      </a>
+                    </div>
+                  )}
                 </div>
               </div>
             </motion.div>

@@ -1,23 +1,40 @@
-import React, { useRef } from 'react';
-import { motion, useScroll, useTransform } from 'motion/react';
+import React from 'react';
+import { motion } from 'motion/react';
+import { Aperture, HeartHandshake, Sparkles, Clock } from 'lucide-react';
 import Container from '../common/Container';
-import ImageWithLoader from '../common/ImageWithLoader';
 import Button from '../common/Button';
 import { siteConfig } from '../../config/siteConfig';
 
-export default function AboutPreview() {
-  const sectionRef = useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: sectionRef,
-    offset: ['start end', 'end start'],
-  });
-  const frameY = useTransform(scrollYProgress, [0, 1], [16, -16]);
+const studioPillars = [
+  {
+    number: '01',
+    icon: Aperture,
+    title: 'Editorial Composition',
+    detail: 'Thoughtful framing and natural light shaped to age gracefully.',
+  },
+  {
+    number: '02',
+    icon: HeartHandshake,
+    title: 'Calm Presence',
+    detail: 'Discreet guidance that keeps every celebration effortless.',
+  },
+  {
+    number: '03',
+    icon: Sparkles,
+    title: 'Honest Emotion',
+    detail: 'Real glances and laughter preserved without stiff staging.',
+  },
+  {
+    number: '04',
+    icon: Clock,
+    title: 'Timeless Grading',
+    detail: 'Warm, true-to-life tones across galleries and cinema films.',
+  },
+];
 
+export default function AboutPreview() {
   return (
-    <section
-      ref={sectionRef}
-      className="py-16 sm:py-24 lg:py-28 bg-editorial-linen border-y border-[#292522]/8 overflow-x-clip"
-    >
+    <section className="py-16 sm:py-24 lg:py-28 bg-editorial-linen border-y border-[#292522]/8 overflow-x-clip">
       <Container wide>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 xl:gap-20 items-center">
           <motion.div
@@ -25,7 +42,7 @@ export default function AboutPreview() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.08 }}
             transition={{ duration: 0.8 }}
-            className="lg:col-span-6 space-y-6 order-2 lg:order-1 max-w-xl"
+            className="lg:col-span-6 space-y-6 max-w-xl"
           >
             <span className="text-[11px] uppercase tracking-[0.28em] text-[#9A8170] font-medium block">
               The Studio
@@ -78,37 +95,68 @@ export default function AboutPreview() {
             </div>
           </motion.div>
 
+          {/* Editorial Studio Craft Panel replacing portrait photo */}
           <motion.div
             initial={{ opacity: 0, y: 28 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.08 }}
             transition={{ duration: 0.8, delay: 0.08 }}
-            className="lg:col-span-6 order-1 lg:order-2 flex justify-center lg:justify-end"
+            className="lg:col-span-6"
           >
-            <div className="relative w-full max-w-[460px] sm:max-w-[500px]">
-              {/* Subtle offset editorial frame */}
-              <motion.div
-                style={{ y: frameY }}
+            <div className="relative bg-[#F7F4EF] border border-[#292522]/12 p-7 sm:p-10 shadow-[0_24px_60px_-30px_rgba(29,27,25,0.22)]">
+              <span
                 aria-hidden="true"
-                className="hidden sm:block absolute -top-4 -right-4 w-full h-full border border-[#9A8170]/35 pointer-events-none"
+                className="pointer-events-none absolute -top-[1px] -left-[1px] w-4 h-4 border-t-2 border-l-2 border-[#9A8170]"
+              />
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -bottom-[1px] -right-[1px] w-4 h-4 border-b-2 border-r-2 border-[#9A8170]"
               />
 
-              <div className="relative bg-[#EAE3DA] shadow-[0_24px_60px_-28px_rgba(29,27,25,0.28)]">
-                <ImageWithLoader
-                  src="/images/about/saurabh-ingle.jpg"
-                  alt="Saurabh Ingle — Founder, Photographer and Videographer holding telephoto lens"
-                  aspectRatio="3 / 4"
-                  objectPosition="center 75%"
-                />
+              <div className="flex items-center justify-between gap-4 pb-6 mb-6 border-b border-[#292522]/10">
+                <div className="flex items-center gap-3">
+                  <img
+                    src={siteConfig.logoPath}
+                    alt="SSI"
+                    className="h-8 w-auto object-contain shrink-0"
+                  />
+                  <span aria-hidden="true" className="h-6 w-[1px] bg-[#9A8170]/45" />
+                  <div>
+                    <p className="font-serif text-xl text-[#292522] leading-none">
+                      Our Craft
+                    </p>
+                    <p className="text-[9px] uppercase tracking-[0.26em] text-[#9A8170] mt-1">
+                      Photography &amp; Cinema
+                    </p>
+                  </div>
+                </div>
+                <span className="hidden sm:inline text-[10px] uppercase tracking-[0.22em] text-[#766B63]">
+                  Est. 2019
+                </span>
               </div>
 
-              <div className="mt-4 flex items-center justify-between gap-4 border-t border-[#292522]/12 pt-3">
-                <p className="font-serif text-lg font-light text-[#292522]">
-                  Saurabh Ingle
-                </p>
-                <p className="text-[10px] uppercase tracking-[0.24em] text-[#766B63]">
-                  {siteConfig.location}
-                </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-7">
+                {studioPillars.map(({ number, icon: Icon, title, detail }) => (
+                  <div key={number} className="space-y-2">
+                    <div className="flex items-center justify-between">
+                      <span className="font-serif text-xl text-[#9A8170] font-light tabular-nums">
+                        {number}
+                      </span>
+                      <Icon className="w-4 h-4 text-[#292522]/65" strokeWidth={1.4} />
+                    </div>
+                    <h3 className="font-serif text-xl font-light text-[#292522] leading-snug">
+                      {title}
+                    </h3>
+                    <p className="text-xs sm:text-[13px] leading-[1.7] text-[#766B63] font-light">
+                      {detail}
+                    </p>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-7 pt-5 border-t border-[#292522]/10 flex flex-wrap items-center justify-between gap-2 text-[10px] uppercase tracking-[0.24em] text-[#766B63]">
+                <span>Saurabh Ingle</span>
+                <span>{siteConfig.location}</span>
               </div>
             </div>
           </motion.div>

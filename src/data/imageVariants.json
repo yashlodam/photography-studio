@@ -34,6 +34,13 @@
     "w800": "/images-opt/images/home/hero-poster-800.webp",
     "w800_width": 800
   },
+  "/images/home/hero-rituals-poster.jpg": {
+    "w1600": "/images-opt/images/home/hero-rituals-poster.webp",
+    "width": 1920,
+    "height": 1080,
+    "w800": "/images-opt/images/home/hero-rituals-poster-800.webp",
+    "w800_width": 800
+  },
   "/images/home/hero-video-poster.jpg": {
     "w1600": "/images-opt/images/home/hero-video-poster.webp",
     "width": 1278,
@@ -46,6 +53,69 @@
     "width": 1200,
     "height": 1600,
     "w800": "/images-opt/images/home/intro-editorial-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/baby-shower/dohale-jevan-story/img-3140.jpeg": {
+    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3140.webp",
+    "width": 1281,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3140-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/baby-shower/dohale-jevan-story/img-3141.jpeg": {
+    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3141.webp",
+    "width": 1281,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3141-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/baby-shower/dohale-jevan-story/img-3142.jpeg": {
+    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3142.webp",
+    "width": 1281,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3142-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/baby-shower/dohale-jevan-story/img-3143.jpeg": {
+    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3143.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3143-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/baby-shower/dohale-jevan-story/img-3144.jpeg": {
+    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3144.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3144-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/baby-shower/dohale-jevan-story/img-3145.jpeg": {
+    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3145.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3145-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/baby-shower/dohale-jevan-story/img-3146.jpeg": {
+    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3146.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3146-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/baby-shower/dohale-jevan-story/img-3147.jpeg": {
+    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3147.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3147-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/baby-shower/dohale-jevan-story/img-3148.jpeg": {
+    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3148.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3148-800.webp",
     "w800_width": 800
   },
   "/images/portfolio/birthdays/ahilya-first-birthday/img-2930.jpeg": {
@@ -356,6 +426,48 @@
     "w800": "/images-opt/images/portfolio/family/golden-hour-family/img-2929-800.webp",
     "w800_width": 800
   },
+  "/images/portfolio/maternity/lakeside-maternity/img-3127.jpeg": {
+    "w1600": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3127.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3127-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/lakeside-maternity/img-3128.jpeg": {
+    "w1600": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3128.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3128-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/lakeside-maternity/img-3129.jpeg": {
+    "w1600": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3129.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3129-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/lakeside-maternity/img-3130.jpeg": {
+    "w1600": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3130.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3130-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/lakeside-maternity/img-3131.jpeg": {
+    "w1600": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3131.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3131-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/lakeside-maternity/img-3132.jpeg": {
+    "w1600": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3132.webp",
+    "width": 1280,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3132-800.webp",
+    "w800_width": 800
+  },
   "/images/portfolio/maternity/maternity-story-01/cover.jpg": {
     "w1600": "/images-opt/images/portfolio/maternity/maternity-story-01/cover.webp",
     "width": 864,
@@ -389,6 +501,48 @@
     "width": 998,
     "height": 626,
     "w800": "/images-opt/images/portfolio/maternity/maternity-story-01/maternity-teal-saree-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/meadow-maternity/img-3133.jpeg": {
+    "w1600": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3133.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3133-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/meadow-maternity/img-3134.jpeg": {
+    "w1600": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3134.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3134-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/meadow-maternity/img-3135.jpeg": {
+    "w1600": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3135.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3135-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/meadow-maternity/img-3136.jpeg": {
+    "w1600": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3136.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3136-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/meadow-maternity/img-3138.jpeg": {
+    "w1600": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3138.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3138-800.webp",
+    "w800_width": 800
+  },
+  "/images/portfolio/maternity/meadow-maternity/img-3139.jpeg": {
+    "w1600": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3139.webp",
+    "width": 1279,
+    "height": 1600,
+    "w800": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3139-800.webp",
     "w800_width": 800
   },
   "/images/portfolio/newborn/newborn-story-01/newborn-blue-painter.jpg": {
@@ -811,11 +965,74 @@
     "w800": "/images-opt/thumbnails/films/baraat-reel-2897-thumb-800.webp",
     "w800_width": 800
   },
+  "/thumbnails/films/coastal-cliff-prewedding-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/coastal-cliff-prewedding-thumb.webp",
+    "width": 1280,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/coastal-cliff-prewedding-thumb-800.webp",
+    "w800_width": 800
+  },
   "/thumbnails/films/event-film-thumb.jpg": {
     "w1600": "/images-opt/thumbnails/films/event-film-thumb.webp",
     "width": 1080,
     "height": 608,
     "w800": "/images-opt/thumbnails/films/event-film-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/gateway-mumbai-prewedding-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/gateway-mumbai-prewedding-thumb.webp",
+    "width": 1276,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/gateway-mumbai-prewedding-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/golden-bridge-prewedding-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/golden-bridge-prewedding-thumb.webp",
+    "width": 1280,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/golden-bridge-prewedding-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/heritage-temple-prewedding-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/heritage-temple-prewedding-thumb.webp",
+    "width": 1280,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/heritage-temple-prewedding-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/lakeside-balcony-prewedding-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/lakeside-balcony-prewedding-thumb.webp",
+    "width": 1280,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/lakeside-balcony-prewedding-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/monsoon-city-prewedding-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/monsoon-city-prewedding-thumb.webp",
+    "width": 1276,
+    "height": 690,
+    "w800": "/images-opt/thumbnails/films/monsoon-city-prewedding-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/mumbai-harbour-prewedding-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/mumbai-harbour-prewedding-thumb.webp",
+    "width": 1280,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/mumbai-harbour-prewedding-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/mumbai-heritage-prewedding-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/mumbai-heritage-prewedding-thumb.webp",
+    "width": 1280,
+    "height": 670,
+    "w800": "/images-opt/thumbnails/films/mumbai-heritage-prewedding-thumb-800.webp",
+    "w800_width": 800
+  },
+  "/thumbnails/films/ocean-shore-prewedding-thumb.jpg": {
+    "w1600": "/images-opt/thumbnails/films/ocean-shore-prewedding-thumb.webp",
+    "width": 1280,
+    "height": 720,
+    "w800": "/images-opt/thumbnails/films/ocean-shore-prewedding-thumb-800.webp",
     "w800_width": 800
   },
   "/thumbnails/films/prewedding-film-thumb.jpg": {
@@ -900,160 +1117,6 @@
     "width": 960,
     "height": 720,
     "w800": "/images-opt/thumbnails/films/wedding-varmala-2817-thumb-800.webp",
-    "w800_width": 800
-  },
-  "/images/home/hero-rituals-poster.jpg": {
-    "w1600": "/images-opt/images/home/hero-rituals-poster.webp",
-    "width": 1920,
-    "height": 1080,
-    "w800": "/images-opt/images/home/hero-rituals-poster-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/maternity/lakeside-maternity/img-3127.jpeg": {
-    "w1600": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3127.webp",
-    "width": 1280,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3127-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/maternity/lakeside-maternity/img-3128.jpeg": {
-    "w1600": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3128.webp",
-    "width": 1280,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3128-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/maternity/lakeside-maternity/img-3129.jpeg": {
-    "w1600": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3129.webp",
-    "width": 1280,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3129-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/maternity/lakeside-maternity/img-3130.jpeg": {
-    "w1600": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3130.webp",
-    "width": 1280,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3130-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/maternity/lakeside-maternity/img-3131.jpeg": {
-    "w1600": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3131.webp",
-    "width": 1280,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3131-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/maternity/lakeside-maternity/img-3132.jpeg": {
-    "w1600": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3132.webp",
-    "width": 1280,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/maternity/lakeside-maternity/img-3132-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/maternity/meadow-maternity/img-3133.jpeg": {
-    "w1600": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3133.webp",
-    "width": 1279,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3133-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/maternity/meadow-maternity/img-3134.jpeg": {
-    "w1600": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3134.webp",
-    "width": 1279,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3134-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/maternity/meadow-maternity/img-3135.jpeg": {
-    "w1600": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3135.webp",
-    "width": 1279,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3135-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/maternity/meadow-maternity/img-3136.jpeg": {
-    "w1600": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3136.webp",
-    "width": 1279,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3136-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/maternity/meadow-maternity/img-3138.jpeg": {
-    "w1600": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3138.webp",
-    "width": 1279,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3138-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/maternity/meadow-maternity/img-3139.jpeg": {
-    "w1600": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3139.webp",
-    "width": 1279,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/maternity/meadow-maternity/img-3139-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/baby-shower/dohale-jevan-story/img-3140.jpeg": {
-    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3140.webp",
-    "width": 1281,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3140-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/baby-shower/dohale-jevan-story/img-3141.jpeg": {
-    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3141.webp",
-    "width": 1281,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3141-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/baby-shower/dohale-jevan-story/img-3142.jpeg": {
-    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3142.webp",
-    "width": 1281,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3142-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/baby-shower/dohale-jevan-story/img-3143.jpeg": {
-    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3143.webp",
-    "width": 1280,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3143-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/baby-shower/dohale-jevan-story/img-3144.jpeg": {
-    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3144.webp",
-    "width": 1280,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3144-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/baby-shower/dohale-jevan-story/img-3145.jpeg": {
-    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3145.webp",
-    "width": 1280,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3145-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/baby-shower/dohale-jevan-story/img-3146.jpeg": {
-    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3146.webp",
-    "width": 1280,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3146-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/baby-shower/dohale-jevan-story/img-3147.jpeg": {
-    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3147.webp",
-    "width": 1280,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3147-800.webp",
-    "w800_width": 800
-  },
-  "/images/portfolio/baby-shower/dohale-jevan-story/img-3148.jpeg": {
-    "w1600": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3148.webp",
-    "width": 1280,
-    "height": 1600,
-    "w800": "/images-opt/images/portfolio/baby-shower/dohale-jevan-story/img-3148-800.webp",
     "w800_width": 800
   }
 }

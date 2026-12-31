@@ -201,8 +201,8 @@ export const servicesData = [
     slug: 'corporate-photography',
     title: 'Corporate Photography',
     shortLabel: 'Corporate',
-    categorySlug: 'professional',
-    heroImage: '/images/portfolio/professional/portraits-story-01/portrait-outdoor-blazer.jpg',
+    categorySlug: 'events',
+    heroImage: '/images/portfolio/events/sanant-sakshi-reception/img-2850.jpeg',
     intro:
       'Clean, cohesive executive portraits, brand photography, team sessions, and corporate gathering documentation.',
     includes: [
@@ -212,9 +212,9 @@ export const servicesData = [
       'Consistent color grading aligned with brand identity',
     ],
     gallery: [
-      '/images/portfolio/professional/portraits-story-01/portrait-outdoor-blazer.jpg',
-      '/images/portfolio/professional/portraits-story-01/portrait-white-shirt.jpg',
-      '/images/portfolio/professional/portraits-story-01/portrait-hall-blazer.jpg',
+      '/images/portfolio/events/sanant-sakshi-reception/img-2850.jpeg',
+      '/images/portfolio/events/sanant-sakshi-reception/img-2851.jpeg',
+      '/images/portfolio/events/sanant-sakshi-reception/img-2860.jpeg',
     ],
     faqs: [
       {

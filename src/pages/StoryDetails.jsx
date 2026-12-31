@@ -61,7 +61,7 @@ export default function StoryDetails() {
             src={story.coverImage}
             alt={story.coverAlt || story.title}
             aspectRatio="4 / 5"
-            objectPosition={story.coverImage.includes('saurabh-ingle') ? 'center 68%' : 'center 22%'}
+            objectPosition="center 22%"
             loading="eager"
             sizes="(max-width: 640px) 95vw, 760px"
             wrapperClassName="mb-12 max-w-2xl mx-auto"

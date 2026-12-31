@@ -106,16 +106,6 @@ export const portfolioCategories = [
     homeAspectRatio: '3 / 4',
     homeObjectPosition: 'center 20%',
   },
-  {
-    slug: 'professional',
-    label: 'Portraits',
-    description: 'Editorial individual, founder, and creative studio portraiture.',
-    coverImage: '/images/portfolio/professional/portraits-story-01/portrait-outdoor-blazer.jpg',
-    featuredOnHome: false,
-    homeTitle: 'Professional Portraits',
-    homeAspectRatio: '3 / 4',
-    homeObjectPosition: 'center 20%',
-  },
 ];
 
 export const homeCategoryCards = portfolioCategories.filter((cat) => cat.featuredOnHome);
@@ -311,7 +301,7 @@ export const portfolioAlbums = [
   },
 
   /* -------------------------------------------------------------------------
-   * PRE-WEDDING (4 Real Stories · 26 Real Photos · 1 Real Film)
+   * PRE-WEDDING (5 Real Stories · 29 Real Photos & Stills · 10 Real Films)
    * ----------------------------------------------------------------------- */
   {
     id: 'coastal-pre-wedding',
@@ -348,6 +338,26 @@ export const portfolioAlbums = [
         duration: '00:42',
         description: 'Candid laughter, traditional silk charm, and genuine connection filmed in natural light.',
       },
+      {
+        id: 'cpw-film-ocean-shore',
+        title: 'Sunrise Shoreline Pre-Wedding Film',
+        src: '/videos/pre-wedding/ocean-shore-prewedding.mp4',
+        expectedPath: '/videos/pre-wedding/ocean-shore-prewedding.mp4',
+        thumbnail: '/thumbnails/films/ocean-shore-prewedding-thumb.jpg',
+        category: 'Pre-Wedding Films',
+        duration: '01:13',
+        description: 'Barefoot waves at sunrise, coastal pines, and unhurried romantic motion filmed with original audio.',
+      },
+      {
+        id: 'cpw-film-coastal-cliff',
+        title: 'Coastal Cliff Pre-Wedding Film',
+        src: '/videos/pre-wedding/coastal-cliff-prewedding.mp4',
+        expectedPath: '/videos/pre-wedding/coastal-cliff-prewedding.mp4',
+        thumbnail: '/thumbnails/films/coastal-cliff-prewedding-thumb.jpg',
+        category: 'Pre-Wedding Films',
+        duration: '00:26',
+        description: 'Windswept green cliffs overlooking the sea, soft linen styling, and joyful open-air twirls.',
+      },
     ],
   },
   {
@@ -374,7 +384,28 @@ export const portfolioAlbums = [
       { id: 'hpw-2872', src: '/images/portfolio/pre-wedding/hills-pre-wedding/img-2872.jpeg', alt: 'Stacked landscape diptych walking through windswept valley grass', section: 'Misty Hills', aspectRatio: '4 / 5' },
       { id: 'hpw-2869', src: '/images/portfolio/pre-wedding/hills-pre-wedding/img-2869.jpeg', alt: 'Three-strip cinema collage of monsoon hill meadow pre-wedding session', section: 'Misty Hills', aspectRatio: '4 / 5' },
     ],
-    videos: [],
+    videos: [
+      {
+        id: 'hpw-film-monsoon-city',
+        title: 'Monsoon Bridge Pre-Wedding Film',
+        src: '/videos/pre-wedding/monsoon-city-prewedding.mp4',
+        expectedPath: '/videos/pre-wedding/monsoon-city-prewedding.mp4',
+        thumbnail: '/thumbnails/films/monsoon-city-prewedding-thumb.jpg',
+        category: 'Pre-Wedding Films',
+        duration: '02:04',
+        description: 'Misty monsoon bridges, playful city bus rides, and candid everyday warmth filmed on location.',
+      },
+      {
+        id: 'hpw-film-golden-bridge',
+        title: 'Golden Hour Pre-Wedding Film',
+        src: '/videos/pre-wedding/golden-bridge-prewedding.mp4',
+        expectedPath: '/videos/pre-wedding/golden-bridge-prewedding.mp4',
+        thumbnail: '/thumbnails/films/golden-bridge-prewedding-thumb.jpg',
+        category: 'Pre-Wedding Films',
+        duration: '02:10',
+        description: 'Soft sunset backlight, royal blue saree elegance, riverside breezes, and morning chai moments.',
+      },
+    ],
   },
   {
     id: 'temple-pre-wedding',
@@ -399,7 +430,28 @@ export const portfolioAlbums = [
       { id: 'tpw-2882', src: '/images/portfolio/pre-wedding/temple-pre-wedding/img-2882.jpeg', alt: 'Matte editorial board displaying serene temple pre-wedding story', section: 'Heritage Temple', aspectRatio: '4 / 5' },
       { id: 'tpw-2885', src: '/images/portfolio/pre-wedding/temple-pre-wedding/img-2885.jpeg', alt: 'Split diptych of romantic walk beside temple reflecting pond', section: 'Heritage Temple', aspectRatio: '4 / 5' },
     ],
-    videos: [],
+    videos: [
+      {
+        id: 'tpw-film-heritage-temple',
+        title: 'Heritage Temple Pre-Wedding Film',
+        src: '/videos/pre-wedding/heritage-temple-prewedding.mp4',
+        expectedPath: '/videos/pre-wedding/heritage-temple-prewedding.mp4',
+        thumbnail: '/thumbnails/films/heritage-temple-prewedding-thumb.jpg',
+        category: 'Pre-Wedding Films',
+        duration: '01:00',
+        description: 'Golden-hour warmth across carved sandstone arches and timeless ivory ethnic silhouettes.',
+      },
+      {
+        id: 'tpw-film-lakeside-balcony',
+        title: 'Lakeside Palace Pre-Wedding Film',
+        src: '/videos/pre-wedding/lakeside-balcony-prewedding.mp4',
+        expectedPath: '/videos/pre-wedding/lakeside-balcony-prewedding.mp4',
+        thumbnail: '/thumbnails/films/lakeside-balcony-prewedding-thumb.jpg',
+        category: 'Pre-Wedding Films',
+        duration: '00:23',
+        description: 'Crimson embroidered couture and ivory tailoring framed along a serene lakeside heritage balcony.',
+      },
+    ],
   },
   {
     id: 'sachin-sonali-pre-wedding',
@@ -425,6 +477,59 @@ export const portfolioAlbums = [
       { id: 'ssp-2902', src: '/images/portfolio/pre-wedding/sachin-sonali-pre-wedding/img-2902.jpeg', alt: 'Minimalist split editorial layout featuring Sachin and Sonali', section: 'Sachin & Sonali', aspectRatio: '4 / 5' },
     ],
     videos: [],
+  },
+  {
+    id: 'mumbai-pre-wedding',
+    slug: 'mumbai-pre-wedding',
+    title: 'Mumbai Heritage Pre-Wedding Films',
+    category: 'Pre-Wedding',
+    categorySlug: 'pre-wedding',
+    coverImage: '/thumbnails/films/gateway-mumbai-prewedding-thumb.jpg',
+    description:
+      'Cinematic South Mumbai pre-wedding films featuring the Gateway of India, historic stone facades, and serene harbour vistas.',
+    storyNote:
+      'Three distinct visual moods filmed across Mumbai’s heritage waterfront—from vibrant floral silk to soft pastel romance and crisp editorial white.',
+    location: 'Mumbai',
+    eventDate: '',
+    featured: false,
+    homeAspectRatio: '16 / 9',
+    photos: [
+      { id: 'mpw-gateway', src: '/thumbnails/films/gateway-mumbai-prewedding-thumb.jpg', alt: 'Couple embracing before Gateway of India in vibrant pink floral saree', section: 'Mumbai Heritage', aspectRatio: '16 / 9' },
+      { id: 'mpw-heritage', src: '/thumbnails/films/mumbai-heritage-prewedding-thumb.jpg', alt: 'Couple dancing beside classic South Mumbai sandstone facade', section: 'Mumbai Heritage', aspectRatio: '16 / 9' },
+      { id: 'mpw-harbour', src: '/thumbnails/films/mumbai-harbour-prewedding-thumb.jpg', alt: 'Romantic waterfront portrait before Gateway of India harbour', section: 'Mumbai Heritage', aspectRatio: '16 / 9' },
+    ],
+    videos: [
+      {
+        id: 'mpw-film-gateway',
+        title: 'Gateway of India Pre-Wedding Film',
+        src: '/videos/pre-wedding/gateway-mumbai-prewedding.mp4',
+        expectedPath: '/videos/pre-wedding/gateway-mumbai-prewedding.mp4',
+        thumbnail: '/thumbnails/films/gateway-mumbai-prewedding-thumb.jpg',
+        category: 'Pre-Wedding Films',
+        duration: '01:51',
+        description: 'Vibrant pink floral silk, heritage colonnades, and sweeping harbour views beside the Gateway of India.',
+      },
+      {
+        id: 'mpw-film-heritage',
+        title: 'Mumbai Heritage Pre-Wedding Film',
+        src: '/videos/pre-wedding/mumbai-heritage-prewedding.mp4',
+        expectedPath: '/videos/pre-wedding/mumbai-heritage-prewedding.mp4',
+        thumbnail: '/thumbnails/films/mumbai-heritage-prewedding-thumb.jpg',
+        category: 'Pre-Wedding Films',
+        duration: '00:51',
+        description: 'Classic South Mumbai streets, iconic sandstone architecture, and sunlit harbour romance in crisp white attire.',
+      },
+      {
+        id: 'mpw-film-harbour',
+        title: 'Harbour Romance Pre-Wedding Teaser',
+        src: '/videos/pre-wedding/mumbai-harbour-prewedding.mp4',
+        expectedPath: '/videos/pre-wedding/mumbai-harbour-prewedding.mp4',
+        thumbnail: '/thumbnails/films/mumbai-harbour-prewedding-thumb.jpg',
+        category: 'Pre-Wedding Films',
+        duration: '00:47',
+        description: 'Tender close-ups, pastel silk, and timeless Gateway of India waterfront vistas with original soundtrack.',
+      },
+    ],
   },
 
   /* -------------------------------------------------------------------------
@@ -854,45 +959,6 @@ export const portfolioAlbums = [
         alt: 'Sleeping newborn wrapped in deep crimson tulle beside red roses, candle, and vintage gramophone',
         section: 'Themed Studio Setups',
         aspectRatio: '16 / 10',
-      },
-    ],
-    videos: [],
-  },
-  {
-    id: 'portraits-story-01',
-    slug: 'portraits-story-01',
-    title: 'Portrait Series 01',
-    category: 'Portraits',
-    categorySlug: 'professional',
-    coverImage: '/images/portfolio/professional/portraits-story-01/portrait-outdoor-blazer.jpg',
-    description:
-      'Clean editorial portraiture framed with soft directional daylight and architectural texture.',
-    storyNote:
-      'Designed for founders, creatives, and professionals seeking timeless, natural expression.',
-    location: '',
-    eventDate: '',
-    featured: false,
-    photos: [
-      {
-        id: 'pr01-1',
-        src: '/images/portfolio/professional/portraits-story-01/portrait-outdoor-blazer.jpg',
-        alt: 'Editorial outdoor portrait adjusting charcoal blazer with sunglasses in warm afternoon light',
-        section: 'Editorial Portraits',
-        aspectRatio: '3 / 4',
-      },
-      {
-        id: 'pr01-2',
-        src: '/images/portfolio/professional/portraits-story-01/portrait-white-shirt.jpg',
-        alt: 'Clean daylight portrait in crisp white shirt beside muted green bamboo foliage',
-        section: 'Editorial Portraits',
-        aspectRatio: '3 / 4',
-      },
-      {
-        id: 'pr01-3',
-        src: '/images/portfolio/professional/portraits-story-01/portrait-hall-blazer.jpg',
-        alt: 'Full-length formal portrait in charcoal blazer and ivory trousers framed by floral marble corridor',
-        section: 'Formal Portraits',
-        aspectRatio: '3 / 4',
       },
     ],
     videos: [],

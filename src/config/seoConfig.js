@@ -82,9 +82,4 @@ export const categorySeoMap = {
     description:
       'Gentle, cozy newborn baby photography with curated studio setups and baby-led pacing by Saurabh Ingle Photography.',
   },
-  professional: {
-    title: 'Professional Portrait Photography | Saurabh Ingle Photography',
-    description:
-      'Editorial individual, formal, founder, and personal branding portrait photography across Akola, Pune, and Nashik.',
-  },
 };

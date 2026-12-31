@@ -1,7 +1,7 @@
 /**
  * Centralized Cinematography & Films Data
  * ---------------------------------------------------------------------------
- * All 14 live films below are upright, web-optimized H.264 MP4 files
+ * All 23 live films below are upright, web-optimized H.264 MP4 files
  * (+faststart, bt709) preserving their original embedded stereo audio.
  */
 
@@ -80,6 +80,123 @@ export const filmsData = [
     featured: true,
     description:
       'Candid laughter, traditional silk charm, and genuine connection filmed in soft natural light.',
+  },
+  {
+    id: 'film-pw-ocean-shore-3186',
+    title: 'Sunrise Shoreline Pre-Wedding Film',
+    category: 'Pre-Wedding Films',
+    categorySlug: 'pre-wedding-films',
+    src: '/videos/pre-wedding/ocean-shore-prewedding.mp4',
+    expectedPath: '/videos/pre-wedding/ocean-shore-prewedding.mp4',
+    thumbnail: '/thumbnails/films/ocean-shore-prewedding-thumb.jpg',
+    duration: '01:13',
+    featured: true,
+    description:
+      'Barefoot waves at sunrise, coastal pines, and unhurried romantic motion filmed with original audio.',
+  },
+  {
+    id: 'film-pw-coastal-cliff-3185',
+    title: 'Coastal Cliff Pre-Wedding Film',
+    category: 'Pre-Wedding Films',
+    categorySlug: 'pre-wedding-films',
+    src: '/videos/pre-wedding/coastal-cliff-prewedding.mp4',
+    expectedPath: '/videos/pre-wedding/coastal-cliff-prewedding.mp4',
+    thumbnail: '/thumbnails/films/coastal-cliff-prewedding-thumb.jpg',
+    duration: '00:26',
+    featured: false,
+    description:
+      'Windswept green cliffs overlooking the sea, soft linen styling, and joyful open-air twirls.',
+  },
+  {
+    id: 'film-pw-heritage-temple-3187',
+    title: 'Heritage Temple Pre-Wedding Film',
+    category: 'Pre-Wedding Films',
+    categorySlug: 'pre-wedding-films',
+    src: '/videos/pre-wedding/heritage-temple-prewedding.mp4',
+    expectedPath: '/videos/pre-wedding/heritage-temple-prewedding.mp4',
+    thumbnail: '/thumbnails/films/heritage-temple-prewedding-thumb.jpg',
+    duration: '01:00',
+    featured: true,
+    description:
+      'Golden-hour warmth across carved sandstone arches and timeless ivory ethnic silhouettes.',
+  },
+  {
+    id: 'film-pw-lakeside-balcony-3188',
+    title: 'Lakeside Palace Pre-Wedding Film',
+    category: 'Pre-Wedding Films',
+    categorySlug: 'pre-wedding-films',
+    src: '/videos/pre-wedding/lakeside-balcony-prewedding.mp4',
+    expectedPath: '/videos/pre-wedding/lakeside-balcony-prewedding.mp4',
+    thumbnail: '/thumbnails/films/lakeside-balcony-prewedding-thumb.jpg',
+    duration: '00:23',
+    featured: false,
+    description:
+      'Crimson embroidered couture and ivory tailoring framed along a serene lakeside heritage balcony.',
+  },
+  {
+    id: 'film-pw-gateway-mumbai-3189',
+    title: 'Gateway of India Pre-Wedding Film',
+    category: 'Pre-Wedding Films',
+    categorySlug: 'pre-wedding-films',
+    src: '/videos/pre-wedding/gateway-mumbai-prewedding.mp4',
+    expectedPath: '/videos/pre-wedding/gateway-mumbai-prewedding.mp4',
+    thumbnail: '/thumbnails/films/gateway-mumbai-prewedding-thumb.jpg',
+    duration: '01:51',
+    featured: true,
+    description:
+      'Vibrant pink floral silk, heritage colonnades, and sweeping harbour views beside the Gateway of India.',
+  },
+  {
+    id: 'film-pw-mumbai-heritage-3190',
+    title: 'Mumbai Heritage Pre-Wedding Film',
+    category: 'Pre-Wedding Films',
+    categorySlug: 'pre-wedding-films',
+    src: '/videos/pre-wedding/mumbai-heritage-prewedding.mp4',
+    expectedPath: '/videos/pre-wedding/mumbai-heritage-prewedding.mp4',
+    thumbnail: '/thumbnails/films/mumbai-heritage-prewedding-thumb.jpg',
+    duration: '00:51',
+    featured: false,
+    description:
+      'Classic South Mumbai streets, iconic sandstone architecture, and sunlit harbour romance in crisp white attire.',
+  },
+  {
+    id: 'film-pw-mumbai-harbour-3191',
+    title: 'Harbour Romance Pre-Wedding Teaser',
+    category: 'Pre-Wedding Films',
+    categorySlug: 'pre-wedding-films',
+    src: '/videos/pre-wedding/mumbai-harbour-prewedding.mp4',
+    expectedPath: '/videos/pre-wedding/mumbai-harbour-prewedding.mp4',
+    thumbnail: '/thumbnails/films/mumbai-harbour-prewedding-thumb.jpg',
+    duration: '00:47',
+    featured: false,
+    description:
+      'Tender close-ups, pastel silk, and timeless Gateway of India waterfront vistas with original soundtrack.',
+  },
+  {
+    id: 'film-pw-monsoon-city-3192',
+    title: 'Monsoon Bridge Pre-Wedding Film',
+    category: 'Pre-Wedding Films',
+    categorySlug: 'pre-wedding-films',
+    src: '/videos/pre-wedding/monsoon-city-prewedding.mp4',
+    expectedPath: '/videos/pre-wedding/monsoon-city-prewedding.mp4',
+    thumbnail: '/thumbnails/films/monsoon-city-prewedding-thumb.jpg',
+    duration: '02:04',
+    featured: false,
+    description:
+      'Misty monsoon bridges, playful city bus rides, and candid everyday warmth filmed on location.',
+  },
+  {
+    id: 'film-pw-golden-bridge-3193',
+    title: 'Golden Hour Pre-Wedding Film',
+    category: 'Pre-Wedding Films',
+    categorySlug: 'pre-wedding-films',
+    src: '/videos/pre-wedding/golden-bridge-prewedding.mp4',
+    expectedPath: '/videos/pre-wedding/golden-bridge-prewedding.mp4',
+    thumbnail: '/thumbnails/films/golden-bridge-prewedding-thumb.jpg',
+    duration: '02:10',
+    featured: false,
+    description:
+      'Soft sunset backlight, royal blue saree elegance, riverside breezes, and morning chai moments.',
   },
   {
     id: 'film-wedding-teaser-01',
