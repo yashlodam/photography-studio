@@ -176,6 +176,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://your-studio-domain.com/portfolio/maternity/lakeside-maternity</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://your-studio-domain.com/portfolio/maternity/meadow-maternity</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://your-studio-domain.com/portfolio/baby-shower/dohale-jevan-story</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://your-studio-domain.com/portfolio/maternity/maternity-story-01</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

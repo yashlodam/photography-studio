@@ -68,20 +68,20 @@ export const servicesData = [
     title: 'Maternity Photography',
     shortLabel: 'Maternity',
     categorySlug: 'maternity',
-    heroImage: '/images/portfolio/maternity/maternity-story-01/maternity-studio-blue-gown.jpg',
+    heroImage: '/images/portfolio/maternity/lakeside-maternity/img-3129.jpeg',
     intro:
-      'Calm, refined maternity sessions celebrating motherhood across editorial studio setups and classic silk styling.',
+      'Calm, refined maternity sessions celebrating motherhood across serene outdoor lakeside, misty meadow, and studio settings.',
     includes: [
       'Solo expectant mother, couple, and immediate family frames',
-      'Indoor studio-light or serene outdoor location options',
+      'Outdoor natural-light or curated studio location options',
       'Thoughtful pacing designed around comfort and ease',
       'Professionally edited high-resolution gallery delivery',
     ],
     gallery: [
+      '/images/portfolio/maternity/lakeside-maternity/img-3129.jpeg',
+      '/images/portfolio/maternity/lakeside-maternity/img-3127.jpeg',
+      '/images/portfolio/maternity/meadow-maternity/img-3135.jpeg',
       '/images/portfolio/maternity/maternity-story-01/maternity-studio-blue-gown.jpg',
-      '/images/portfolio/maternity/maternity-story-01/maternity-orange-tulle-couple.jpg',
-      '/images/portfolio/maternity/maternity-story-01/maternity-denim-couple.jpg',
-      '/images/portfolio/maternity/maternity-story-01/maternity-teal-saree.jpg',
     ],
     faqs: [
       {
@@ -95,16 +95,21 @@ export const servicesData = [
     title: 'Baby Shower Photography',
     shortLabel: 'Baby Shower',
     categorySlug: 'baby-shower',
-    heroImage: '/images/portfolio/family/golden-hour-family/img-2924.webp',
+    heroImage: '/images/portfolio/baby-shower/dohale-jevan-story/img-3140.jpeg',
     intro:
-      'Warm, observant storytelling preserving every Dohale Jevan blessing, floral celebration detail, and heartfelt embrace.',
+      'Warm, observant storytelling preserving every Dohale Jevan blessing, floral jewelry detail, and heartfelt embrace.',
     includes: [
       'Mother-to-be, couple, and family group portraiture',
       'Styling, floral, table, and celebration detail coverage',
       'Candid rituals, games, and laughter throughout the gathering',
       'Optional highlight video clip upon request',
     ],
-    gallery: [],
+    gallery: [
+      '/images/portfolio/baby-shower/dohale-jevan-story/img-3140.jpeg',
+      '/images/portfolio/baby-shower/dohale-jevan-story/img-3141.jpeg',
+      '/images/portfolio/baby-shower/dohale-jevan-story/img-3146.jpeg',
+      '/images/portfolio/baby-shower/dohale-jevan-story/img-3148.jpeg',
+    ],
     faqs: [
       {
         q: 'Can we combine baby shower coverage with short portrait moments?',
