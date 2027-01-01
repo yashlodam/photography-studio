@@ -1,7 +1,7 @@
 /**
  * Centralized Cinematography & Films Data
  * ---------------------------------------------------------------------------
- * All 23 live films below are upright, web-optimized H.264 MP4 files
+ * All 22 live films below are upright, web-optimized H.264 MP4 files
  * (+faststart, bt709) preserving their original embedded stereo audio.
  */
 
@@ -67,19 +67,6 @@ export const filmsData = [
     featured: true,
     description:
       'A cinematic reception entrance framed by glowing clouds of mist and towering cold-pyro sparkler fountains.',
-  },
-  {
-    id: 'film-prewedding-01',
-    title: 'Pre-Wedding Film — Story 01',
-    category: 'Pre-Wedding Films',
-    categorySlug: 'pre-wedding-films',
-    src: '/videos/pre-wedding/pre-wedding-film.mp4',
-    expectedPath: '/videos/pre-wedding/pre-wedding-film.mp4',
-    thumbnail: '/thumbnails/films/prewedding-film-thumb.jpg',
-    duration: '00:42',
-    featured: true,
-    description:
-      'Candid laughter, traditional silk charm, and genuine connection filmed in soft natural light.',
   },
   {
     id: 'film-pw-ocean-shore-3186',

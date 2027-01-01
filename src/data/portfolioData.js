@@ -301,7 +301,7 @@ export const portfolioAlbums = [
   },
 
   /* -------------------------------------------------------------------------
-   * PRE-WEDDING (5 Real Stories · 29 Real Photos & Stills · 10 Real Films)
+   * PRE-WEDDING (5 Real Stories · 29 Real Photos & Stills · 9 Real Films)
    * ----------------------------------------------------------------------- */
   {
     id: 'coastal-pre-wedding',
@@ -328,16 +328,6 @@ export const portfolioAlbums = [
       { id: 'cpw-2895', src: '/images/portfolio/pre-wedding/coastal-pre-wedding/img-2895.jpeg', alt: 'Nine-frame coastal pre-wedding contact story collage', section: 'Coastal Pre-Wedding', aspectRatio: '3 / 4' },
     ],
     videos: [
-      {
-        id: 'cpw-film',
-        title: 'Pre-Wedding Film — Story 01',
-        src: '/videos/pre-wedding/pre-wedding-film.mp4',
-        expectedPath: '/videos/pre-wedding/pre-wedding-film.mp4',
-        thumbnail: '/thumbnails/films/prewedding-film-thumb.jpg',
-        category: 'Pre-Wedding Films',
-        duration: '00:42',
-        description: 'Candid laughter, traditional silk charm, and genuine connection filmed in natural light.',
-      },
       {
         id: 'cpw-film-ocean-shore',
         title: 'Sunrise Shoreline Pre-Wedding Film',
